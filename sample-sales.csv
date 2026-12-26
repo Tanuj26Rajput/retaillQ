@@ -1,0 +1,1147 @@
+id,product,category,date,qty,price,cost,discount,status,payment,customer,channel
+ORD-10049,Smartwatch,Electronics,2026-01-01,3,3999,2200,0,Delivered,Credit card,CUS-1357,Social commerce
+ORD-10073,Glass water bottle,Home & Living,2026-01-01,2,699,240,0,Delivered,UPI,CUS-1211,Online store
+ORD-10088,Hydrating serum,Beauty,2026-01-01,2,1099,420,220,Delivered,Cash on delivery,CUS-1359,Online store
+ORD-10008,Travel grooming kit,Beauty,2026-01-02,3,1499,650,0,Delivered,UPI,CUS-1253,Marketplace
+ORD-10026,Classic sneakers,Fashion,2026-01-02,3,2999,1550,0,Delivered,Cash on delivery,CUS-1140,Social commerce
+ORD-10030,Classic sneakers,Fashion,2026-01-02,1,2999,1550,0,Delivered,UPI,CUS-1417,Social commerce
+ORD-10093,Ceramic mug set,Home & Living,2026-01-02,1,799,340,0,Delivered,UPI,CUS-1408,Marketplace
+ORD-10102,Leather card holder,Accessories,2026-01-02,3,849,280,255,Delivered,Wallet,CUS-1094,Marketplace
+ORD-10001,Wireless earbuds,Electronics,2026-01-03,3,2499,1290,750,Delivered,UPI,CUS-1353,Marketplace
+ORD-10005,Classic sneakers,Fashion,2026-01-03,2,2999,1550,0,Delivered,Debit card,CUS-1413,Social commerce
+ORD-10048,Wireless earbuds,Electronics,2026-01-03,1,2499,1290,250,Delivered,Debit card,CUS-1065,Online store
+ORD-10091,Smartwatch,Electronics,2026-01-03,3,3999,2200,0,Delivered,UPI,CUS-1136,Social commerce
+ORD-10101,Smartwatch,Electronics,2026-01-03,1,3999,2200,0,Delivered,UPI,CUS-1383,Online store
+ORD-10116,Ceramic mug set,Home & Living,2026-01-03,1,799,340,80,Delivered,Cash on delivery,CUS-1158,Online store
+ORD-10122,Hydrating serum,Beauty,2026-01-03,2,1099,420,0,Delivered,Debit card,CUS-1381,Social commerce
+ORD-10125,Hydrating serum,Beauty,2026-01-03,2,1099,420,0,Delivered,Cash on delivery,CUS-1124,Marketplace
+ORD-10007,Canvas tote,Accessories,2026-01-04,3,599,200,0,Delivered,UPI,CUS-1471,Social commerce
+ORD-10054,Classic sneakers,Fashion,2026-01-04,1,2999,1550,0,Delivered,Wallet,CUS-1336,Online store
+ORD-10118,Leather card holder,Accessories,2026-01-04,1,849,280,0,Delivered,Debit card,CUS-1079,Online store
+ORD-10124,Glass water bottle,Home & Living,2026-01-04,3,699,240,0,Delivered,UPI,CUS-1094,Marketplace
+ORD-10003,Smartwatch,Electronics,2026-01-05,3,3999,2200,0,Delivered,Credit card,CUS-1052,Social commerce
+ORD-10080,Canvas tote,Accessories,2026-01-05,3,599,200,0,Delivered,Cash on delivery,CUS-1462,Marketplace
+ORD-10115,Ceramic mug set,Home & Living,2026-01-05,1,799,340,0,Delivered,UPI,CUS-1225,Online store
+ORD-10002,Leather card holder,Accessories,2026-01-06,3,849,280,0,Delivered,Wallet,CUS-1336,Social commerce
+ORD-10050,Daily skincare kit,Beauty,2026-01-06,2,1299,500,0,Delivered,Credit card,CUS-1027,Social commerce
+ORD-10068,Ceramic mug set,Home & Living,2026-01-06,3,799,340,240,Delivered,Debit card,CUS-1388,Online store
+ORD-10103,Cotton essentials tee,Fashion,2026-01-06,2,899,340,180,Pending,UPI,CUS-1016,Marketplace
+ORD-10025,Everyday backpack,Fashion,2026-01-07,2,1999,880,0,Delivered,Credit card,CUS-1466,Online store
+ORD-10058,Smartwatch,Electronics,2026-01-07,1,3999,2200,0,Delivered,Wallet,CUS-1480,Marketplace
+ORD-10106,USB-C power bank,Electronics,2026-01-07,3,1499,720,0,Delivered,Wallet,CUS-1301,Social commerce
+ORD-10071,Everyday backpack,Fashion,2026-01-08,3,1999,880,0,Delivered,Wallet,CUS-1256,Social commerce
+ORD-10077,Desk lamp,Home & Living,2026-01-08,2,1699,750,0,Pending,Wallet,CUS-1359,Social commerce
+ORD-10081,Polarized sunglasses,Accessories,2026-01-08,2,1599,670,320,Delivered,Cash on delivery,CUS-1091,Marketplace
+ORD-10090,Bluetooth speaker,Electronics,2026-01-08,2,1899,900,0,Delivered,Wallet,CUS-1429,Online store
+ORD-10108,Cotton essentials tee,Fashion,2026-01-08,3,899,340,270,Delivered,Wallet,CUS-1315,Marketplace
+ORD-10126,Canvas tote,Accessories,2026-01-08,1,599,200,0,Delivered,Cash on delivery,CUS-1138,Online store
+ORD-10018,Polarized sunglasses,Accessories,2026-01-09,2,1599,670,0,Delivered,Credit card,CUS-1451,Marketplace
+ORD-10032,Classic sneakers,Fashion,2026-01-09,2,2999,1550,0,Delivered,UPI,CUS-1221,Social commerce
+ORD-10065,Hydrating serum,Beauty,2026-01-09,1,1099,420,110,Delivered,Debit card,CUS-1203,Social commerce
+ORD-10099,Classic sneakers,Fashion,2026-01-09,3,2999,1550,0,Delivered,Wallet,CUS-1215,Social commerce
+ORD-10109,Leather card holder,Accessories,2026-01-09,2,849,280,170,Pending,Wallet,CUS-1032,Marketplace
+ORD-10040,Polarized sunglasses,Accessories,2026-01-10,3,1599,670,480,Delivered,Cash on delivery,CUS-1106,Marketplace
+ORD-10052,Canvas tote,Accessories,2026-01-10,3,599,200,0,Delivered,Debit card,CUS-1460,Marketplace
+ORD-10085,Glass water bottle,Home & Living,2026-01-10,1,699,240,0,Delivered,Credit card,CUS-1350,Social commerce
+ORD-10011,Ceramic mug set,Home & Living,2026-01-11,1,799,340,80,Delivered,Wallet,CUS-1066,Online store
+ORD-10113,Canvas tote,Accessories,2026-01-11,1,599,200,0,Delivered,Debit card,CUS-1211,Social commerce
+ORD-10016,Wireless earbuds,Electronics,2026-01-12,2,2499,1290,0,Delivered,Wallet,CUS-1149,Social commerce
+ORD-10053,Daily skincare kit,Beauty,2026-01-12,1,1299,500,0,Cancelled,Cash on delivery,CUS-1101,Online store
+ORD-10094,Daily skincare kit,Beauty,2026-01-12,2,1299,500,260,Delivered,Wallet,CUS-1108,Marketplace
+ORD-10121,Desk lamp,Home & Living,2026-01-12,1,1699,750,0,Delivered,Credit card,CUS-1336,Social commerce
+ORD-10041,Hydrating serum,Beauty,2026-01-13,3,1099,420,0,Delivered,UPI,CUS-1270,Social commerce
+ORD-10083,Daily skincare kit,Beauty,2026-01-13,3,1299,500,0,Delivered,Cash on delivery,CUS-1276,Social commerce
+ORD-10111,Daily skincare kit,Beauty,2026-01-13,3,1299,500,0,Delivered,Wallet,CUS-1244,Online store
+ORD-10013,Everyday backpack,Fashion,2026-01-14,3,1999,880,600,Delivered,UPI,CUS-1333,Marketplace
+ORD-10027,Travel grooming kit,Beauty,2026-01-14,3,1499,650,0,Delivered,UPI,CUS-1288,Marketplace
+ORD-10029,Glass water bottle,Home & Living,2026-01-15,1,699,240,70,Delivered,Debit card,CUS-1019,Online store
+ORD-10051,USB-C power bank,Electronics,2026-01-15,3,1499,720,0,Delivered,Debit card,CUS-1462,Social commerce
+ORD-10078,Hydrating serum,Beauty,2026-01-15,3,1099,420,0,Delivered,Debit card,CUS-1177,Social commerce
+ORD-10082,Desk lamp,Home & Living,2026-01-15,3,1699,750,0,Delivered,Cash on delivery,CUS-1398,Marketplace
+ORD-10120,Wireless earbuds,Electronics,2026-01-15,1,2499,1290,0,Delivered,Credit card,CUS-1346,Online store
+ORD-10123,Daily skincare kit,Beauty,2026-01-15,1,1299,500,0,Delivered,UPI,CUS-1402,Marketplace
+ORD-10004,Polarized sunglasses,Accessories,2026-01-16,1,1599,670,160,Delivered,Wallet,CUS-1273,Online store
+ORD-10020,USB-C power bank,Electronics,2026-01-16,3,1499,720,0,Delivered,Wallet,CUS-1094,Online store
+ORD-10019,Classic sneakers,Fashion,2026-01-17,3,2999,1550,0,Delivered,Cash on delivery,CUS-1184,Online store
+ORD-10075,Smartwatch,Electronics,2026-01-17,2,3999,2200,0,Delivered,UPI,CUS-1271,Social commerce
+ORD-10086,Ceramic mug set,Home & Living,2026-01-17,3,799,340,0,Delivered,UPI,CUS-1330,Social commerce
+ORD-10112,Cotton essentials tee,Fashion,2026-01-17,3,899,340,0,Delivered,Cash on delivery,CUS-1118,Social commerce
+ORD-10038,Cotton essentials tee,Fashion,2026-01-18,1,899,340,0,Delivered,Wallet,CUS-1153,Marketplace
+ORD-10104,Everyday backpack,Fashion,2026-01-18,3,1999,880,0,Delivered,Cash on delivery,CUS-1348,Marketplace
+ORD-10022,Hydrating serum,Beauty,2026-01-19,1,1099,420,0,Delivered,Wallet,CUS-1400,Social commerce
+ORD-10042,Cotton essentials tee,Fashion,2026-01-19,1,899,340,0,Cancelled,Debit card,CUS-1415,Online store
+ORD-10055,Desk lamp,Home & Living,2026-01-19,3,1699,750,0,Delivered,Debit card,CUS-1206,Online store
+ORD-10072,Canvas tote,Accessories,2026-01-19,3,599,200,0,Cancelled,Wallet,CUS-1204,Marketplace
+ORD-10036,Glass water bottle,Home & Living,2026-01-20,1,699,240,0,Delivered,Cash on delivery,CUS-1021,Social commerce
+ORD-10047,Canvas tote,Accessories,2026-01-20,2,599,200,0,Delivered,Credit card,CUS-1128,Marketplace
+ORD-10066,Wireless earbuds,Electronics,2026-01-20,1,2499,1290,0,Delivered,Debit card,CUS-1047,Online store
+ORD-10028,Polarized sunglasses,Accessories,2026-01-21,3,1599,670,0,Delivered,Debit card,CUS-1027,Online store
+ORD-10069,Leather card holder,Accessories,2026-01-21,2,849,280,0,Delivered,Credit card,CUS-1244,Online store
+ORD-10110,Leather card holder,Accessories,2026-01-21,3,849,280,0,Delivered,Debit card,CUS-1475,Online store
+ORD-10015,USB-C power bank,Electronics,2026-01-22,1,1499,720,0,Delivered,Credit card,CUS-1095,Online store
+ORD-10037,Daily skincare kit,Beauty,2026-01-22,3,1299,500,0,Delivered,Wallet,CUS-1443,Social commerce
+ORD-10046,Smartwatch,Electronics,2026-01-22,1,3999,2200,0,Delivered,UPI,CUS-1085,Online store
+ORD-10061,Smartwatch,Electronics,2026-01-22,1,3999,2200,0,Delivered,Debit card,CUS-1251,Marketplace
+ORD-10074,Bluetooth speaker,Electronics,2026-01-22,1,1899,900,190,Delivered,Wallet,CUS-1230,Marketplace
+ORD-10097,Everyday backpack,Fashion,2026-01-22,3,1999,880,600,Delivered,Debit card,CUS-1426,Online store
+ORD-10012,Hydrating serum,Beauty,2026-01-23,2,1099,420,220,Delivered,UPI,CUS-1046,Social commerce
+ORD-10014,Wireless earbuds,Electronics,2026-01-23,1,2499,1290,0,Returned,Credit card,CUS-1181,Social commerce
+ORD-10057,Classic sneakers,Fashion,2026-01-23,1,2999,1550,0,Delivered,Cash on delivery,CUS-1432,Online store
+ORD-10098,Ceramic mug set,Home & Living,2026-01-23,3,799,340,0,Delivered,Cash on delivery,CUS-1321,Social commerce
+ORD-10114,Daily skincare kit,Beauty,2026-01-23,2,1299,500,0,Returned,Credit card,CUS-1280,Marketplace
+ORD-10119,Leather card holder,Accessories,2026-01-23,1,849,280,0,Delivered,Credit card,CUS-1239,Social commerce
+ORD-10010,Wireless earbuds,Electronics,2026-01-24,2,2499,1290,0,Delivered,UPI,CUS-1394,Social commerce
+ORD-10045,Daily skincare kit,Beauty,2026-01-24,2,1299,500,0,Delivered,Wallet,CUS-1130,Marketplace
+ORD-10087,Everyday backpack,Fashion,2026-01-24,2,1999,880,0,Delivered,Credit card,CUS-1117,Marketplace
+ORD-10017,Glass water bottle,Home & Living,2026-01-25,1,699,240,0,Delivered,Cash on delivery,CUS-1119,Online store
+ORD-10034,Canvas tote,Accessories,2026-01-25,2,599,200,0,Delivered,Cash on delivery,CUS-1431,Social commerce
+ORD-10035,Smartwatch,Electronics,2026-01-25,1,3999,2200,0,Delivered,UPI,CUS-1085,Marketplace
+ORD-10059,Wireless earbuds,Electronics,2026-01-25,2,2499,1290,0,Delivered,Wallet,CUS-1249,Social commerce
+ORD-10064,Hydrating serum,Beauty,2026-01-25,3,1099,420,330,Delivered,Wallet,CUS-1348,Marketplace
+ORD-10070,Hydrating serum,Beauty,2026-01-25,1,1099,420,110,Returned,Credit card,CUS-1280,Online store
+ORD-10092,Daily skincare kit,Beauty,2026-01-25,3,1299,500,0,Delivered,Debit card,CUS-1460,Online store
+ORD-10100,Classic sneakers,Fashion,2026-01-25,2,2999,1550,0,Delivered,Wallet,CUS-1225,Marketplace
+ORD-10023,Polarized sunglasses,Accessories,2026-01-26,2,1599,670,0,Delivered,Wallet,CUS-1352,Marketplace
+ORD-10033,Classic sneakers,Fashion,2026-01-26,2,2999,1550,0,Delivered,Wallet,CUS-1328,Social commerce
+ORD-10043,Wireless earbuds,Electronics,2026-01-26,1,2499,1290,0,Delivered,Debit card,CUS-1211,Marketplace
+ORD-10076,Canvas tote,Accessories,2026-01-26,2,599,200,0,Pending,Wallet,CUS-1129,Social commerce
+ORD-10105,Ceramic mug set,Home & Living,2026-01-26,3,799,340,240,Delivered,Credit card,CUS-1370,Marketplace
+ORD-10107,Ceramic mug set,Home & Living,2026-01-26,2,799,340,0,Delivered,Wallet,CUS-1067,Social commerce
+ORD-10006,Bluetooth speaker,Electronics,2026-01-27,1,1899,900,190,Delivered,Debit card,CUS-1392,Social commerce
+ORD-10021,Desk lamp,Home & Living,2026-01-27,3,1699,750,510,Pending,Debit card,CUS-1021,Marketplace
+ORD-10044,Canvas tote,Accessories,2026-01-27,2,599,200,0,Delivered,Cash on delivery,CUS-1443,Marketplace
+ORD-10056,USB-C power bank,Electronics,2026-01-27,3,1499,720,0,Delivered,Debit card,CUS-1332,Social commerce
+ORD-10067,Wireless earbuds,Electronics,2026-01-27,1,2499,1290,250,Delivered,UPI,CUS-1366,Social commerce
+ORD-10089,Smartwatch,Electronics,2026-01-27,1,3999,2200,0,Delivered,Cash on delivery,CUS-1407,Online store
+ORD-10095,USB-C power bank,Electronics,2026-01-27,1,1499,720,150,Delivered,Wallet,CUS-1198,Marketplace
+ORD-10039,Smartwatch,Electronics,2026-01-28,1,3999,2200,0,Delivered,Credit card,CUS-1148,Online store
+ORD-10060,Travel grooming kit,Beauty,2026-01-29,2,1499,650,300,Delivered,Debit card,CUS-1189,Online store
+ORD-10063,Desk lamp,Home & Living,2026-01-29,2,1699,750,0,Delivered,Cash on delivery,CUS-1412,Social commerce
+ORD-10009,Leather card holder,Accessories,2026-01-30,3,849,280,0,Delivered,UPI,CUS-1157,Marketplace
+ORD-10079,Canvas tote,Accessories,2026-01-30,1,599,200,60,Delivered,Credit card,CUS-1106,Social commerce
+ORD-10024,Wireless earbuds,Electronics,2026-01-31,3,2499,1290,0,Delivered,Cash on delivery,CUS-1348,Social commerce
+ORD-10031,Classic sneakers,Fashion,2026-01-31,3,2999,1550,0,Delivered,Cash on delivery,CUS-1285,Social commerce
+ORD-10062,Bluetooth speaker,Electronics,2026-01-31,1,1899,900,0,Delivered,Wallet,CUS-1302,Social commerce
+ORD-10084,Desk lamp,Home & Living,2026-01-31,3,1699,750,0,Delivered,UPI,CUS-1268,Marketplace
+ORD-10096,Daily skincare kit,Beauty,2026-01-31,1,1299,500,0,Delivered,UPI,CUS-1117,Online store
+ORD-10117,Bluetooth speaker,Electronics,2026-01-31,1,1899,900,0,Delivered,Credit card,CUS-1012,Online store
+ORD-10138,Daily skincare kit,Beauty,2026-02-01,1,1299,500,0,Delivered,Wallet,CUS-1130,Marketplace
+ORD-10165,Daily skincare kit,Beauty,2026-02-01,3,1299,500,0,Delivered,Cash on delivery,CUS-1136,Online store
+ORD-10195,USB-C power bank,Electronics,2026-02-01,2,1499,720,0,Cancelled,Credit card,CUS-1014,Social commerce
+ORD-10221,Travel grooming kit,Beauty,2026-02-01,1,1499,650,0,Delivered,Cash on delivery,CUS-1220,Social commerce
+ORD-10260,Wireless earbuds,Electronics,2026-02-01,3,2499,1290,0,Delivered,Cash on delivery,CUS-1273,Marketplace
+ORD-10266,Everyday backpack,Fashion,2026-02-01,3,1999,880,600,Delivered,Credit card,CUS-1342,Marketplace
+ORD-10142,Canvas tote,Accessories,2026-02-02,2,599,200,0,Delivered,Debit card,CUS-1345,Marketplace
+ORD-10188,Everyday backpack,Fashion,2026-02-02,1,1999,880,0,Delivered,UPI,CUS-1391,Social commerce
+ORD-10203,Cotton essentials tee,Fashion,2026-02-02,2,899,340,0,Delivered,Credit card,CUS-1001,Social commerce
+ORD-10246,Bluetooth speaker,Electronics,2026-02-02,3,1899,900,570,Returned,Wallet,CUS-1154,Social commerce
+ORD-10248,USB-C power bank,Electronics,2026-02-02,2,1499,720,300,Delivered,Debit card,CUS-1474,Social commerce
+ORD-10257,Classic sneakers,Fashion,2026-02-02,2,2999,1550,0,Cancelled,Debit card,CUS-1223,Social commerce
+ORD-10269,Ceramic mug set,Home & Living,2026-02-02,1,799,340,0,Returned,Cash on delivery,CUS-1157,Social commerce
+ORD-10148,Leather card holder,Accessories,2026-02-03,1,849,280,0,Delivered,Debit card,CUS-1471,Online store
+ORD-10152,Hydrating serum,Beauty,2026-02-03,3,1099,420,0,Delivered,Credit card,CUS-1293,Online store
+ORD-10155,Classic sneakers,Fashion,2026-02-03,3,2999,1550,0,Delivered,UPI,CUS-1007,Social commerce
+ORD-10164,Wireless earbuds,Electronics,2026-02-03,3,2499,1290,750,Delivered,Debit card,CUS-1480,Marketplace
+ORD-10191,Everyday backpack,Fashion,2026-02-03,2,1999,880,0,Delivered,Debit card,CUS-1143,Social commerce
+ORD-10194,Classic sneakers,Fashion,2026-02-03,1,2999,1550,0,Delivered,Credit card,CUS-1178,Marketplace
+ORD-10209,Desk lamp,Home & Living,2026-02-03,1,1699,750,170,Delivered,Cash on delivery,CUS-1331,Marketplace
+ORD-10213,Wireless earbuds,Electronics,2026-02-03,1,2499,1290,0,Delivered,Wallet,CUS-1467,Online store
+ORD-10253,Bluetooth speaker,Electronics,2026-02-03,3,1899,900,0,Delivered,Cash on delivery,CUS-1276,Online store
+ORD-10131,Leather card holder,Accessories,2026-02-04,3,849,280,0,Delivered,Wallet,CUS-1274,Social commerce
+ORD-10151,Cotton essentials tee,Fashion,2026-02-04,1,899,340,0,Delivered,Wallet,CUS-1339,Social commerce
+ORD-10215,USB-C power bank,Electronics,2026-02-04,1,1499,720,0,Cancelled,Debit card,CUS-1296,Marketplace
+ORD-10226,Daily skincare kit,Beauty,2026-02-04,2,1299,500,260,Delivered,UPI,CUS-1474,Online store
+ORD-10239,Everyday backpack,Fashion,2026-02-04,2,1999,880,0,Delivered,Cash on delivery,CUS-1261,Online store
+ORD-10252,Ceramic mug set,Home & Living,2026-02-04,2,799,340,0,Delivered,Credit card,CUS-1358,Online store
+ORD-10262,Classic sneakers,Fashion,2026-02-04,1,2999,1550,0,Delivered,Debit card,CUS-1154,Marketplace
+ORD-10156,Travel grooming kit,Beauty,2026-02-05,3,1499,650,0,Delivered,Cash on delivery,CUS-1308,Social commerce
+ORD-10168,Leather card holder,Accessories,2026-02-05,3,849,280,0,Delivered,UPI,CUS-1136,Marketplace
+ORD-10170,Bluetooth speaker,Electronics,2026-02-05,3,1899,900,0,Delivered,Debit card,CUS-1373,Social commerce
+ORD-10177,Travel grooming kit,Beauty,2026-02-05,3,1499,650,0,Delivered,Cash on delivery,CUS-1030,Social commerce
+ORD-10187,USB-C power bank,Electronics,2026-02-05,1,1499,720,0,Delivered,UPI,CUS-1339,Social commerce
+ORD-10219,Canvas tote,Accessories,2026-02-05,3,599,200,0,Returned,Credit card,CUS-1282,Social commerce
+ORD-10224,USB-C power bank,Electronics,2026-02-05,1,1499,720,150,Pending,Credit card,CUS-1009,Online store
+ORD-10180,Classic sneakers,Fashion,2026-02-06,2,2999,1550,0,Delivered,Credit card,CUS-1337,Marketplace
+ORD-10184,Glass water bottle,Home & Living,2026-02-06,1,699,240,70,Delivered,Credit card,CUS-1342,Marketplace
+ORD-10251,Hydrating serum,Beauty,2026-02-06,1,1099,420,0,Pending,Wallet,CUS-1360,Social commerce
+ORD-10274,Ceramic mug set,Home & Living,2026-02-06,1,799,340,0,Delivered,Credit card,CUS-1136,Social commerce
+ORD-10275,Hydrating serum,Beauty,2026-02-06,3,1099,420,0,Delivered,Credit card,CUS-1175,Marketplace
+ORD-10134,Wireless earbuds,Electronics,2026-02-07,3,2499,1290,750,Delivered,UPI,CUS-1118,Marketplace
+ORD-10144,Cotton essentials tee,Fashion,2026-02-07,2,899,340,0,Returned,Cash on delivery,CUS-1122,Online store
+ORD-10153,Ceramic mug set,Home & Living,2026-02-07,2,799,340,0,Returned,Credit card,CUS-1349,Social commerce
+ORD-10172,Travel grooming kit,Beauty,2026-02-07,3,1499,650,0,Delivered,Wallet,CUS-1186,Social commerce
+ORD-10234,Desk lamp,Home & Living,2026-02-07,3,1699,750,0,Delivered,Debit card,CUS-1151,Online store
+ORD-10276,Polarized sunglasses,Accessories,2026-02-07,1,1599,670,0,Returned,Cash on delivery,CUS-1014,Marketplace
+ORD-10135,Leather card holder,Accessories,2026-02-08,1,849,280,0,Delivered,Debit card,CUS-1462,Online store
+ORD-10147,Smartwatch,Electronics,2026-02-08,3,3999,2200,0,Delivered,Cash on delivery,CUS-1194,Social commerce
+ORD-10169,Classic sneakers,Fashion,2026-02-08,2,2999,1550,0,Delivered,Credit card,CUS-1370,Social commerce
+ORD-10228,Glass water bottle,Home & Living,2026-02-08,3,699,240,0,Delivered,Wallet,CUS-1370,Social commerce
+ORD-10270,Canvas tote,Accessories,2026-02-08,2,599,200,120,Delivered,Credit card,CUS-1286,Online store
+ORD-10271,USB-C power bank,Electronics,2026-02-08,1,1499,720,150,Delivered,Wallet,CUS-1193,Marketplace
+ORD-10129,Cotton essentials tee,Fashion,2026-02-09,3,899,340,0,Delivered,UPI,CUS-1237,Marketplace
+ORD-10133,Classic sneakers,Fashion,2026-02-09,3,2999,1550,0,Delivered,Cash on delivery,CUS-1470,Social commerce
+ORD-10175,Everyday backpack,Fashion,2026-02-09,3,1999,880,0,Delivered,Credit card,CUS-1346,Online store
+ORD-10216,Everyday backpack,Fashion,2026-02-09,3,1999,880,600,Cancelled,UPI,CUS-1240,Marketplace
+ORD-10218,Desk lamp,Home & Living,2026-02-09,2,1699,750,0,Delivered,UPI,CUS-1323,Social commerce
+ORD-10229,Polarized sunglasses,Accessories,2026-02-09,3,1599,670,0,Delivered,UPI,CUS-1197,Online store
+ORD-10247,Classic sneakers,Fashion,2026-02-09,3,2999,1550,0,Delivered,Credit card,CUS-1055,Online store
+ORD-10259,Wireless earbuds,Electronics,2026-02-09,2,2499,1290,0,Delivered,Credit card,CUS-1074,Marketplace
+ORD-10186,Desk lamp,Home & Living,2026-02-10,1,1699,750,0,Delivered,Debit card,CUS-1361,Online store
+ORD-10212,Daily skincare kit,Beauty,2026-02-10,3,1299,500,390,Delivered,Debit card,CUS-1475,Online store
+ORD-10223,Everyday backpack,Fashion,2026-02-10,3,1999,880,600,Returned,Wallet,CUS-1252,Online store
+ORD-10241,Hydrating serum,Beauty,2026-02-10,3,1099,420,0,Delivered,Debit card,CUS-1288,Online store
+ORD-10154,Classic sneakers,Fashion,2026-02-11,1,2999,1550,0,Cancelled,UPI,CUS-1370,Marketplace
+ORD-10189,USB-C power bank,Electronics,2026-02-11,1,1499,720,0,Delivered,Debit card,CUS-1393,Online store
+ORD-10204,Ceramic mug set,Home & Living,2026-02-11,3,799,340,0,Delivered,Debit card,CUS-1377,Marketplace
+ORD-10211,Daily skincare kit,Beauty,2026-02-11,3,1299,500,0,Delivered,UPI,CUS-1067,Online store
+ORD-10220,Hydrating serum,Beauty,2026-02-11,3,1099,420,0,Delivered,Wallet,CUS-1444,Online store
+ORD-10244,Classic sneakers,Fashion,2026-02-11,2,2999,1550,600,Delivered,Debit card,CUS-1222,Social commerce
+ORD-10272,Classic sneakers,Fashion,2026-02-11,1,2999,1550,300,Delivered,Wallet,CUS-1041,Social commerce
+ORD-10161,Leather card holder,Accessories,2026-02-12,1,849,280,0,Delivered,Wallet,CUS-1291,Social commerce
+ORD-10171,Leather card holder,Accessories,2026-02-12,1,849,280,85,Cancelled,Credit card,CUS-1263,Marketplace
+ORD-10174,Hydrating serum,Beauty,2026-02-12,1,1099,420,0,Delivered,Wallet,CUS-1096,Marketplace
+ORD-10179,Glass water bottle,Home & Living,2026-02-12,3,699,240,210,Returned,Credit card,CUS-1069,Marketplace
+ORD-10185,Smartwatch,Electronics,2026-02-12,1,3999,2200,0,Delivered,UPI,CUS-1389,Online store
+ORD-10200,Desk lamp,Home & Living,2026-02-12,2,1699,750,340,Delivered,UPI,CUS-1328,Marketplace
+ORD-10230,Everyday backpack,Fashion,2026-02-12,3,1999,880,0,Delivered,Wallet,CUS-1109,Social commerce
+ORD-10233,USB-C power bank,Electronics,2026-02-12,3,1499,720,450,Delivered,UPI,CUS-1382,Marketplace
+ORD-10249,USB-C power bank,Electronics,2026-02-12,1,1499,720,0,Delivered,Cash on delivery,CUS-1017,Social commerce
+ORD-10265,Ceramic mug set,Home & Living,2026-02-12,1,799,340,0,Delivered,Debit card,CUS-1434,Online store
+ORD-10159,Polarized sunglasses,Accessories,2026-02-13,2,1599,670,0,Delivered,Wallet,CUS-1404,Online store
+ORD-10160,USB-C power bank,Electronics,2026-02-13,1,1499,720,0,Delivered,Credit card,CUS-1435,Online store
+ORD-10166,Canvas tote,Accessories,2026-02-13,3,599,200,180,Delivered,Wallet,CUS-1148,Social commerce
+ORD-10173,Travel grooming kit,Beauty,2026-02-13,2,1499,650,0,Delivered,UPI,CUS-1026,Marketplace
+ORD-10231,Ceramic mug set,Home & Living,2026-02-13,3,799,340,240,Delivered,Cash on delivery,CUS-1154,Marketplace
+ORD-10240,USB-C power bank,Electronics,2026-02-13,3,1499,720,0,Delivered,UPI,CUS-1064,Online store
+ORD-10127,Classic sneakers,Fashion,2026-02-14,1,2999,1550,0,Delivered,Debit card,CUS-1152,Marketplace
+ORD-10128,Wireless earbuds,Electronics,2026-02-14,1,2499,1290,0,Delivered,Wallet,CUS-1165,Online store
+ORD-10130,Everyday backpack,Fashion,2026-02-14,2,1999,880,400,Delivered,Credit card,CUS-1045,Online store
+ORD-10139,Classic sneakers,Fashion,2026-02-14,3,2999,1550,0,Delivered,Debit card,CUS-1224,Online store
+ORD-10150,Glass water bottle,Home & Living,2026-02-14,2,699,240,0,Delivered,Credit card,CUS-1015,Social commerce
+ORD-10210,Travel grooming kit,Beauty,2026-02-14,2,1499,650,0,Delivered,Cash on delivery,CUS-1056,Online store
+ORD-10205,Wireless earbuds,Electronics,2026-02-15,1,2499,1290,250,Delivered,Wallet,CUS-1250,Social commerce
+ORD-10143,Desk lamp,Home & Living,2026-02-16,3,1699,750,0,Delivered,Debit card,CUS-1385,Social commerce
+ORD-10250,Ceramic mug set,Home & Living,2026-02-16,1,799,340,0,Delivered,Credit card,CUS-1018,Online store
+ORD-10162,Hydrating serum,Beauty,2026-02-17,2,1099,420,0,Delivered,UPI,CUS-1020,Online store
+ORD-10176,Daily skincare kit,Beauty,2026-02-17,2,1299,500,0,Delivered,UPI,CUS-1075,Social commerce
+ORD-10178,Polarized sunglasses,Accessories,2026-02-17,3,1599,670,0,Delivered,Credit card,CUS-1241,Social commerce
+ORD-10197,Cotton essentials tee,Fashion,2026-02-17,2,899,340,0,Delivered,Wallet,CUS-1249,Marketplace
+ORD-10198,Canvas tote,Accessories,2026-02-17,3,599,200,180,Delivered,Wallet,CUS-1080,Social commerce
+ORD-10238,Glass water bottle,Home & Living,2026-02-17,2,699,240,140,Delivered,Cash on delivery,CUS-1109,Online store
+ORD-10243,Everyday backpack,Fashion,2026-02-17,2,1999,880,400,Delivered,Debit card,CUS-1181,Online store
+ORD-10193,Desk lamp,Home & Living,2026-02-18,2,1699,750,0,Delivered,Cash on delivery,CUS-1058,Social commerce
+ORD-10242,Smartwatch,Electronics,2026-02-18,1,3999,2200,0,Delivered,Credit card,CUS-1406,Online store
+ORD-10140,Everyday backpack,Fashion,2026-02-19,2,1999,880,0,Delivered,Credit card,CUS-1477,Online store
+ORD-10145,Desk lamp,Home & Living,2026-02-19,1,1699,750,0,Delivered,Cash on delivery,CUS-1127,Online store
+ORD-10277,Bluetooth speaker,Electronics,2026-02-19,3,1899,900,0,Delivered,UPI,CUS-1315,Marketplace
+ORD-10157,Everyday backpack,Fashion,2026-02-20,2,1999,880,0,Delivered,Credit card,CUS-1409,Social commerce
+ORD-10163,Canvas tote,Accessories,2026-02-20,1,599,200,0,Delivered,Cash on delivery,CUS-1194,Social commerce
+ORD-10202,USB-C power bank,Electronics,2026-02-20,3,1499,720,0,Delivered,UPI,CUS-1108,Online store
+ORD-10214,Bluetooth speaker,Electronics,2026-02-20,2,1899,900,0,Returned,Debit card,CUS-1221,Social commerce
+ORD-10227,Everyday backpack,Fashion,2026-02-20,2,1999,880,0,Cancelled,Debit card,CUS-1003,Social commerce
+ORD-10132,Everyday backpack,Fashion,2026-02-21,1,1999,880,200,Delivered,Debit card,CUS-1115,Marketplace
+ORD-10158,Desk lamp,Home & Living,2026-02-21,2,1699,750,0,Delivered,Credit card,CUS-1312,Marketplace
+ORD-10225,Everyday backpack,Fashion,2026-02-21,2,1999,880,0,Delivered,Debit card,CUS-1326,Online store
+ORD-10149,Hydrating serum,Beauty,2026-02-22,1,1099,420,110,Delivered,Debit card,CUS-1122,Social commerce
+ORD-10208,Travel grooming kit,Beauty,2026-02-22,3,1499,650,0,Delivered,UPI,CUS-1306,Social commerce
+ORD-10255,Cotton essentials tee,Fashion,2026-02-22,2,899,340,0,Delivered,Credit card,CUS-1366,Marketplace
+ORD-10167,Ceramic mug set,Home & Living,2026-02-23,1,799,340,0,Delivered,Debit card,CUS-1023,Online store
+ORD-10192,Cotton essentials tee,Fashion,2026-02-23,3,899,340,0,Delivered,Cash on delivery,CUS-1063,Online store
+ORD-10207,Hydrating serum,Beauty,2026-02-23,3,1099,420,330,Delivered,UPI,CUS-1202,Marketplace
+ORD-10267,Daily skincare kit,Beauty,2026-02-23,2,1299,500,0,Delivered,UPI,CUS-1285,Online store
+ORD-10136,Everyday backpack,Fashion,2026-02-24,3,1999,880,600,Delivered,Credit card,CUS-1413,Marketplace
+ORD-10206,Wireless earbuds,Electronics,2026-02-24,2,2499,1290,0,Returned,Cash on delivery,CUS-1168,Online store
+ORD-10232,Hydrating serum,Beauty,2026-02-24,1,1099,420,0,Delivered,Credit card,CUS-1009,Social commerce
+ORD-10235,Travel grooming kit,Beauty,2026-02-24,2,1499,650,0,Delivered,Credit card,CUS-1233,Marketplace
+ORD-10236,Daily skincare kit,Beauty,2026-02-24,3,1299,500,0,Delivered,Cash on delivery,CUS-1189,Online store
+ORD-10245,Daily skincare kit,Beauty,2026-02-24,1,1299,500,0,Delivered,UPI,CUS-1074,Online store
+ORD-10263,Ceramic mug set,Home & Living,2026-02-24,3,799,340,0,Delivered,UPI,CUS-1406,Social commerce
+ORD-10181,Everyday backpack,Fashion,2026-02-25,1,1999,880,0,Delivered,Debit card,CUS-1012,Social commerce
+ORD-10196,Desk lamp,Home & Living,2026-02-25,2,1699,750,0,Pending,Cash on delivery,CUS-1169,Social commerce
+ORD-10201,Daily skincare kit,Beauty,2026-02-25,2,1299,500,0,Delivered,Wallet,CUS-1024,Marketplace
+ORD-10258,Everyday backpack,Fashion,2026-02-25,3,1999,880,600,Delivered,Wallet,CUS-1155,Online store
+ORD-10268,Wireless earbuds,Electronics,2026-02-25,2,2499,1290,500,Delivered,Wallet,CUS-1218,Online store
+ORD-10146,Hydrating serum,Beauty,2026-02-26,2,1099,420,0,Cancelled,UPI,CUS-1370,Online store
+ORD-10182,Everyday backpack,Fashion,2026-02-26,3,1999,880,0,Delivered,UPI,CUS-1126,Social commerce
+ORD-10264,Travel grooming kit,Beauty,2026-02-26,3,1499,650,0,Delivered,Cash on delivery,CUS-1005,Online store
+ORD-10137,USB-C power bank,Electronics,2026-02-27,1,1499,720,0,Delivered,UPI,CUS-1001,Marketplace
+ORD-10183,Everyday backpack,Fashion,2026-02-27,1,1999,880,0,Delivered,Cash on delivery,CUS-1475,Social commerce
+ORD-10237,Ceramic mug set,Home & Living,2026-02-27,1,799,340,0,Delivered,UPI,CUS-1331,Marketplace
+ORD-10256,Desk lamp,Home & Living,2026-02-27,3,1699,750,0,Delivered,UPI,CUS-1002,Online store
+ORD-10273,Everyday backpack,Fashion,2026-02-27,1,1999,880,0,Cancelled,Debit card,CUS-1241,Social commerce
+ORD-10141,Hydrating serum,Beauty,2026-02-28,3,1099,420,0,Delivered,Wallet,CUS-1074,Social commerce
+ORD-10190,Cotton essentials tee,Fashion,2026-02-28,3,899,340,0,Delivered,Credit card,CUS-1201,Social commerce
+ORD-10199,USB-C power bank,Electronics,2026-02-28,1,1499,720,150,Delivered,Debit card,CUS-1337,Social commerce
+ORD-10217,Glass water bottle,Home & Living,2026-02-28,1,699,240,0,Cancelled,Cash on delivery,CUS-1373,Social commerce
+ORD-10222,Polarized sunglasses,Accessories,2026-02-28,1,1599,670,0,Pending,UPI,CUS-1480,Online store
+ORD-10254,Smartwatch,Electronics,2026-02-28,3,3999,2200,0,Delivered,Debit card,CUS-1175,Online store
+ORD-10261,Canvas tote,Accessories,2026-02-28,2,599,200,0,Delivered,UPI,CUS-1360,Social commerce
+ORD-10289,Hydrating serum,Beauty,2026-03-01,3,1099,420,0,Delivered,Credit card,CUS-1432,Social commerce
+ORD-10291,Bluetooth speaker,Electronics,2026-03-01,3,1899,900,570,Delivered,Debit card,CUS-1198,Social commerce
+ORD-10330,Daily skincare kit,Beauty,2026-03-01,2,1299,500,0,Delivered,Credit card,CUS-1281,Online store
+ORD-10355,Bluetooth speaker,Electronics,2026-03-01,3,1899,900,0,Delivered,Cash on delivery,CUS-1306,Online store
+ORD-10363,Desk lamp,Home & Living,2026-03-01,3,1699,750,510,Delivered,Debit card,CUS-1076,Online store
+ORD-10430,Polarized sunglasses,Accessories,2026-03-01,3,1599,670,0,Cancelled,Debit card,CUS-1329,Marketplace
+ORD-10300,Hydrating serum,Beauty,2026-03-02,2,1099,420,0,Delivered,Credit card,CUS-1333,Social commerce
+ORD-10301,Travel grooming kit,Beauty,2026-03-03,2,1499,650,0,Delivered,Wallet,CUS-1067,Social commerce
+ORD-10344,Desk lamp,Home & Living,2026-03-03,2,1699,750,0,Delivered,Cash on delivery,CUS-1256,Online store
+ORD-10378,USB-C power bank,Electronics,2026-03-03,3,1499,720,0,Delivered,Cash on delivery,CUS-1016,Marketplace
+ORD-10384,Ceramic mug set,Home & Living,2026-03-03,1,799,340,0,Delivered,Wallet,CUS-1191,Social commerce
+ORD-10388,USB-C power bank,Electronics,2026-03-03,2,1499,720,0,Pending,Wallet,CUS-1001,Online store
+ORD-10440,Travel grooming kit,Beauty,2026-03-03,1,1499,650,0,Delivered,Cash on delivery,CUS-1350,Online store
+ORD-10374,Canvas tote,Accessories,2026-03-04,1,599,200,0,Delivered,Cash on delivery,CUS-1018,Online store
+ORD-10414,Smartwatch,Electronics,2026-03-04,3,3999,2200,0,Delivered,Wallet,CUS-1402,Marketplace
+ORD-10437,Leather card holder,Accessories,2026-03-04,1,849,280,0,Delivered,Wallet,CUS-1139,Social commerce
+ORD-10445,Glass water bottle,Home & Living,2026-03-04,1,699,240,0,Delivered,Credit card,CUS-1125,Marketplace
+ORD-10307,Polarized sunglasses,Accessories,2026-03-05,1,1599,670,160,Delivered,UPI,CUS-1348,Online store
+ORD-10405,Everyday backpack,Fashion,2026-03-05,1,1999,880,200,Cancelled,Debit card,CUS-1110,Online store
+ORD-10411,Smartwatch,Electronics,2026-03-05,1,3999,2200,0,Delivered,Cash on delivery,CUS-1147,Online store
+ORD-10424,Everyday backpack,Fashion,2026-03-05,1,1999,880,0,Delivered,UPI,CUS-1058,Online store
+ORD-10425,Everyday backpack,Fashion,2026-03-05,3,1999,880,0,Delivered,UPI,CUS-1317,Marketplace
+ORD-10290,Everyday backpack,Fashion,2026-03-06,2,1999,880,0,Delivered,Cash on delivery,CUS-1119,Social commerce
+ORD-10308,Everyday backpack,Fashion,2026-03-06,1,1999,880,200,Delivered,Cash on delivery,CUS-1249,Online store
+ORD-10329,Ceramic mug set,Home & Living,2026-03-06,2,799,340,0,Delivered,Credit card,CUS-1455,Online store
+ORD-10347,Wireless earbuds,Electronics,2026-03-06,3,2499,1290,0,Delivered,Credit card,CUS-1088,Social commerce
+ORD-10367,Desk lamp,Home & Living,2026-03-06,3,1699,750,510,Delivered,Wallet,CUS-1074,Online store
+ORD-10446,Cotton essentials tee,Fashion,2026-03-06,3,899,340,0,Delivered,UPI,CUS-1083,Social commerce
+ORD-10282,Polarized sunglasses,Accessories,2026-03-07,2,1599,670,320,Returned,Wallet,CUS-1273,Social commerce
+ORD-10324,Ceramic mug set,Home & Living,2026-03-07,1,799,340,0,Delivered,UPI,CUS-1461,Marketplace
+ORD-10349,Ceramic mug set,Home & Living,2026-03-07,2,799,340,0,Delivered,UPI,CUS-1258,Marketplace
+ORD-10350,Smartwatch,Electronics,2026-03-07,1,3999,2200,0,Delivered,Wallet,CUS-1301,Marketplace
+ORD-10364,Polarized sunglasses,Accessories,2026-03-07,1,1599,670,0,Delivered,Cash on delivery,CUS-1341,Online store
+ORD-10366,Smartwatch,Electronics,2026-03-07,2,3999,2200,800,Delivered,Wallet,CUS-1042,Marketplace
+ORD-10395,Glass water bottle,Home & Living,2026-03-07,2,699,240,0,Pending,UPI,CUS-1443,Online store
+ORD-10420,Travel grooming kit,Beauty,2026-03-07,1,1499,650,150,Delivered,Cash on delivery,CUS-1254,Marketplace
+ORD-10428,Leather card holder,Accessories,2026-03-08,1,849,280,0,Delivered,Wallet,CUS-1265,Online store
+ORD-10431,Hydrating serum,Beauty,2026-03-08,3,1099,420,0,Delivered,Credit card,CUS-1174,Online store
+ORD-10334,Daily skincare kit,Beauty,2026-03-09,1,1299,500,0,Pending,UPI,CUS-1199,Marketplace
+ORD-10343,Smartwatch,Electronics,2026-03-09,2,3999,2200,0,Returned,Debit card,CUS-1038,Marketplace
+ORD-10365,Glass water bottle,Home & Living,2026-03-09,1,699,240,0,Cancelled,Credit card,CUS-1008,Online store
+ORD-10394,Glass water bottle,Home & Living,2026-03-09,3,699,240,0,Delivered,Wallet,CUS-1345,Marketplace
+ORD-10397,Leather card holder,Accessories,2026-03-09,1,849,280,0,Delivered,Cash on delivery,CUS-1395,Online store
+ORD-10427,Canvas tote,Accessories,2026-03-09,3,599,200,0,Cancelled,Wallet,CUS-1040,Marketplace
+ORD-10438,Glass water bottle,Home & Living,2026-03-09,3,699,240,0,Delivered,Credit card,CUS-1368,Social commerce
+ORD-10448,Everyday backpack,Fashion,2026-03-09,3,1999,880,0,Delivered,Wallet,CUS-1189,Marketplace
+ORD-10327,Glass water bottle,Home & Living,2026-03-10,1,699,240,70,Delivered,UPI,CUS-1269,Social commerce
+ORD-10354,Travel grooming kit,Beauty,2026-03-10,3,1499,650,0,Delivered,Debit card,CUS-1387,Online store
+ORD-10443,Smartwatch,Electronics,2026-03-10,1,3999,2200,400,Returned,Wallet,CUS-1037,Social commerce
+ORD-10295,Bluetooth speaker,Electronics,2026-03-11,2,1899,900,380,Delivered,Wallet,CUS-1223,Social commerce
+ORD-10297,Hydrating serum,Beauty,2026-03-11,3,1099,420,0,Delivered,Cash on delivery,CUS-1314,Marketplace
+ORD-10306,Bluetooth speaker,Electronics,2026-03-11,2,1899,900,380,Delivered,Cash on delivery,CUS-1096,Online store
+ORD-10415,Cotton essentials tee,Fashion,2026-03-11,2,899,340,0,Delivered,UPI,CUS-1468,Marketplace
+ORD-10299,Leather card holder,Accessories,2026-03-12,2,849,280,0,Returned,Credit card,CUS-1346,Online store
+ORD-10310,Desk lamp,Home & Living,2026-03-12,2,1699,750,0,Delivered,Cash on delivery,CUS-1470,Marketplace
+ORD-10317,Ceramic mug set,Home & Living,2026-03-12,2,799,340,0,Delivered,Cash on delivery,CUS-1362,Social commerce
+ORD-10331,Cotton essentials tee,Fashion,2026-03-12,3,899,340,0,Delivered,Debit card,CUS-1008,Marketplace
+ORD-10342,USB-C power bank,Electronics,2026-03-12,2,1499,720,0,Delivered,Wallet,CUS-1423,Social commerce
+ORD-10410,Bluetooth speaker,Electronics,2026-03-12,2,1899,900,0,Pending,Cash on delivery,CUS-1136,Social commerce
+ORD-10436,Cotton essentials tee,Fashion,2026-03-12,3,899,340,0,Delivered,Credit card,CUS-1338,Social commerce
+ORD-10442,Travel grooming kit,Beauty,2026-03-12,3,1499,650,0,Delivered,UPI,CUS-1254,Social commerce
+ORD-10353,Cotton essentials tee,Fashion,2026-03-13,3,899,340,0,Delivered,UPI,CUS-1169,Marketplace
+ORD-10357,Hydrating serum,Beauty,2026-03-13,1,1099,420,0,Delivered,Credit card,CUS-1101,Marketplace
+ORD-10362,Leather card holder,Accessories,2026-03-13,2,849,280,0,Delivered,Wallet,CUS-1418,Social commerce
+ORD-10423,Everyday backpack,Fashion,2026-03-13,1,1999,880,200,Delivered,UPI,CUS-1324,Social commerce
+ORD-10315,Polarized sunglasses,Accessories,2026-03-14,1,1599,670,0,Delivered,UPI,CUS-1324,Social commerce
+ORD-10322,Hydrating serum,Beauty,2026-03-14,2,1099,420,220,Delivered,Wallet,CUS-1055,Social commerce
+ORD-10377,Leather card holder,Accessories,2026-03-14,1,849,280,0,Returned,Credit card,CUS-1136,Online store
+ORD-10429,Canvas tote,Accessories,2026-03-14,2,599,200,0,Cancelled,Credit card,CUS-1249,Social commerce
+ORD-10280,Everyday backpack,Fashion,2026-03-15,1,1999,880,200,Delivered,UPI,CUS-1361,Marketplace
+ORD-10283,USB-C power bank,Electronics,2026-03-15,1,1499,720,0,Delivered,Credit card,CUS-1364,Online store
+ORD-10311,Glass water bottle,Home & Living,2026-03-15,1,699,240,70,Delivered,Credit card,CUS-1289,Online store
+ORD-10333,Daily skincare kit,Beauty,2026-03-15,3,1299,500,0,Delivered,Cash on delivery,CUS-1348,Social commerce
+ORD-10337,Smartwatch,Electronics,2026-03-15,3,3999,2200,0,Delivered,Cash on delivery,CUS-1322,Online store
+ORD-10368,Travel grooming kit,Beauty,2026-03-15,2,1499,650,0,Delivered,Wallet,CUS-1090,Marketplace
+ORD-10447,Travel grooming kit,Beauty,2026-03-15,1,1499,650,0,Delivered,UPI,CUS-1129,Social commerce
+ORD-10286,Travel grooming kit,Beauty,2026-03-16,3,1499,650,0,Delivered,UPI,CUS-1053,Online store
+ORD-10314,Travel grooming kit,Beauty,2026-03-16,2,1499,650,0,Delivered,Debit card,CUS-1202,Marketplace
+ORD-10390,Classic sneakers,Fashion,2026-03-16,2,2999,1550,0,Delivered,Debit card,CUS-1375,Online store
+ORD-10413,Leather card holder,Accessories,2026-03-16,3,849,280,0,Delivered,Wallet,CUS-1088,Social commerce
+ORD-10451,Polarized sunglasses,Accessories,2026-03-16,3,1599,670,0,Cancelled,Credit card,CUS-1276,Online store
+ORD-10370,Desk lamp,Home & Living,2026-03-17,3,1699,750,0,Delivered,Debit card,CUS-1132,Social commerce
+ORD-10382,Wireless earbuds,Electronics,2026-03-17,3,2499,1290,750,Delivered,UPI,CUS-1437,Social commerce
+ORD-10401,Travel grooming kit,Beauty,2026-03-17,2,1499,650,0,Delivered,UPI,CUS-1312,Marketplace
+ORD-10279,Wireless earbuds,Electronics,2026-03-18,3,2499,1290,750,Delivered,Cash on delivery,CUS-1229,Online store
+ORD-10312,Desk lamp,Home & Living,2026-03-18,3,1699,750,0,Delivered,Credit card,CUS-1359,Marketplace
+ORD-10318,Cotton essentials tee,Fashion,2026-03-18,2,899,340,180,Delivered,Wallet,CUS-1183,Social commerce
+ORD-10326,Polarized sunglasses,Accessories,2026-03-18,2,1599,670,320,Delivered,Credit card,CUS-1025,Online store
+ORD-10332,Desk lamp,Home & Living,2026-03-18,3,1699,750,510,Delivered,Credit card,CUS-1085,Online store
+ORD-10336,Desk lamp,Home & Living,2026-03-18,2,1699,750,0,Delivered,UPI,CUS-1189,Online store
+ORD-10341,Bluetooth speaker,Electronics,2026-03-18,3,1899,900,570,Returned,Wallet,CUS-1326,Marketplace
+ORD-10379,Everyday backpack,Fashion,2026-03-18,1,1999,880,0,Delivered,Debit card,CUS-1394,Marketplace
+ORD-10392,Polarized sunglasses,Accessories,2026-03-18,2,1599,670,0,Delivered,Cash on delivery,CUS-1062,Online store
+ORD-10403,Travel grooming kit,Beauty,2026-03-18,3,1499,650,0,Delivered,UPI,CUS-1174,Online store
+ORD-10284,Polarized sunglasses,Accessories,2026-03-19,2,1599,670,320,Returned,Debit card,CUS-1154,Online store
+ORD-10309,Canvas tote,Accessories,2026-03-19,2,599,200,0,Delivered,Debit card,CUS-1098,Marketplace
+ORD-10372,USB-C power bank,Electronics,2026-03-19,1,1499,720,0,Delivered,UPI,CUS-1179,Marketplace
+ORD-10385,USB-C power bank,Electronics,2026-03-19,1,1499,720,0,Cancelled,Wallet,CUS-1106,Online store
+ORD-10398,Everyday backpack,Fashion,2026-03-19,3,1999,880,0,Pending,Debit card,CUS-1301,Online store
+ORD-10450,Ceramic mug set,Home & Living,2026-03-19,3,799,340,240,Delivered,Credit card,CUS-1106,Marketplace
+ORD-10285,Everyday backpack,Fashion,2026-03-20,3,1999,880,0,Delivered,Wallet,CUS-1122,Marketplace
+ORD-10293,Polarized sunglasses,Accessories,2026-03-20,2,1599,670,0,Delivered,Wallet,CUS-1143,Online store
+ORD-10328,Daily skincare kit,Beauty,2026-03-20,2,1299,500,0,Delivered,UPI,CUS-1314,Online store
+ORD-10339,Classic sneakers,Fashion,2026-03-20,3,2999,1550,0,Delivered,Debit card,CUS-1390,Online store
+ORD-10358,Classic sneakers,Fashion,2026-03-20,2,2999,1550,0,Pending,UPI,CUS-1468,Marketplace
+ORD-10376,Wireless earbuds,Electronics,2026-03-20,1,2499,1290,0,Returned,Debit card,CUS-1122,Online store
+ORD-10407,Classic sneakers,Fashion,2026-03-20,3,2999,1550,0,Delivered,Credit card,CUS-1192,Online store
+ORD-10418,Ceramic mug set,Home & Living,2026-03-20,2,799,340,0,Pending,Wallet,CUS-1403,Online store
+ORD-10441,Desk lamp,Home & Living,2026-03-20,2,1699,750,0,Returned,Wallet,CUS-1284,Online store
+ORD-10278,Leather card holder,Accessories,2026-03-21,1,849,280,85,Delivered,Debit card,CUS-1434,Online store
+ORD-10335,Glass water bottle,Home & Living,2026-03-21,2,699,240,0,Delivered,Cash on delivery,CUS-1477,Social commerce
+ORD-10340,Smartwatch,Electronics,2026-03-21,1,3999,2200,400,Delivered,Wallet,CUS-1475,Marketplace
+ORD-10346,Daily skincare kit,Beauty,2026-03-21,1,1299,500,130,Delivered,Cash on delivery,CUS-1127,Marketplace
+ORD-10393,Desk lamp,Home & Living,2026-03-21,1,1699,750,0,Delivered,Debit card,CUS-1021,Social commerce
+ORD-10408,Smartwatch,Electronics,2026-03-21,2,3999,2200,800,Delivered,Debit card,CUS-1111,Marketplace
+ORD-10325,Canvas tote,Accessories,2026-03-22,2,599,200,120,Delivered,Cash on delivery,CUS-1428,Marketplace
+ORD-10383,Classic sneakers,Fashion,2026-03-22,2,2999,1550,600,Delivered,UPI,CUS-1152,Online store
+ORD-10421,Canvas tote,Accessories,2026-03-22,1,599,200,0,Delivered,UPI,CUS-1299,Marketplace
+ORD-10444,Canvas tote,Accessories,2026-03-22,3,599,200,0,Delivered,Wallet,CUS-1465,Online store
+ORD-10296,USB-C power bank,Electronics,2026-03-23,1,1499,720,0,Pending,Debit card,CUS-1299,Online store
+ORD-10316,Canvas tote,Accessories,2026-03-23,2,599,200,0,Delivered,Credit card,CUS-1242,Marketplace
+ORD-10338,Travel grooming kit,Beauty,2026-03-23,3,1499,650,0,Delivered,UPI,CUS-1304,Marketplace
+ORD-10371,Travel grooming kit,Beauty,2026-03-23,1,1499,650,0,Delivered,Credit card,CUS-1061,Marketplace
+ORD-10381,Hydrating serum,Beauty,2026-03-23,3,1099,420,0,Cancelled,Wallet,CUS-1120,Marketplace
+ORD-10389,Polarized sunglasses,Accessories,2026-03-23,3,1599,670,480,Delivered,Credit card,CUS-1360,Social commerce
+ORD-10399,USB-C power bank,Electronics,2026-03-23,3,1499,720,0,Returned,Wallet,CUS-1361,Social commerce
+ORD-10404,Travel grooming kit,Beauty,2026-03-23,3,1499,650,0,Delivered,Cash on delivery,CUS-1277,Online store
+ORD-10432,Daily skincare kit,Beauty,2026-03-23,2,1299,500,0,Pending,Credit card,CUS-1188,Marketplace
+ORD-10345,Wireless earbuds,Electronics,2026-03-24,3,2499,1290,0,Delivered,Credit card,CUS-1041,Online store
+ORD-10416,Bluetooth speaker,Electronics,2026-03-24,1,1899,900,0,Delivered,Debit card,CUS-1384,Marketplace
+ORD-10281,Everyday backpack,Fashion,2026-03-25,1,1999,880,200,Delivered,UPI,CUS-1128,Marketplace
+ORD-10352,Leather card holder,Accessories,2026-03-25,1,849,280,0,Delivered,Cash on delivery,CUS-1453,Marketplace
+ORD-10386,Glass water bottle,Home & Living,2026-03-25,1,699,240,0,Delivered,Credit card,CUS-1217,Social commerce
+ORD-10391,Everyday backpack,Fashion,2026-03-25,3,1999,880,0,Delivered,Credit card,CUS-1441,Online store
+ORD-10409,Wireless earbuds,Electronics,2026-03-25,2,2499,1290,0,Delivered,Credit card,CUS-1176,Social commerce
+ORD-10433,USB-C power bank,Electronics,2026-03-25,2,1499,720,0,Delivered,Credit card,CUS-1446,Social commerce
+ORD-10449,Classic sneakers,Fashion,2026-03-25,1,2999,1550,0,Delivered,Cash on delivery,CUS-1311,Marketplace
+ORD-10288,Ceramic mug set,Home & Living,2026-03-26,2,799,340,0,Delivered,Credit card,CUS-1464,Social commerce
+ORD-10294,Leather card holder,Accessories,2026-03-26,1,849,280,0,Delivered,Credit card,CUS-1450,Marketplace
+ORD-10305,Cotton essentials tee,Fashion,2026-03-26,1,899,340,0,Delivered,Credit card,CUS-1167,Online store
+ORD-10356,Ceramic mug set,Home & Living,2026-03-26,2,799,340,0,Delivered,Wallet,CUS-1272,Online store
+ORD-10360,Bluetooth speaker,Electronics,2026-03-26,1,1899,900,0,Delivered,Credit card,CUS-1377,Marketplace
+ORD-10406,Classic sneakers,Fashion,2026-03-26,1,2999,1550,300,Pending,UPI,CUS-1054,Social commerce
+ORD-10422,USB-C power bank,Electronics,2026-03-26,1,1499,720,150,Delivered,Cash on delivery,CUS-1296,Online store
+ORD-10298,Polarized sunglasses,Accessories,2026-03-27,2,1599,670,320,Delivered,Cash on delivery,CUS-1277,Online store
+ORD-10319,Cotton essentials tee,Fashion,2026-03-27,1,899,340,0,Delivered,Debit card,CUS-1145,Marketplace
+ORD-10439,Cotton essentials tee,Fashion,2026-03-27,1,899,340,90,Delivered,Cash on delivery,CUS-1149,Social commerce
+ORD-10454,Daily skincare kit,Beauty,2026-03-27,1,1299,500,0,Delivered,Debit card,CUS-1090,Social commerce
+ORD-10313,Leather card holder,Accessories,2026-03-28,3,849,280,255,Delivered,Cash on delivery,CUS-1463,Marketplace
+ORD-10323,Hydrating serum,Beauty,2026-03-28,2,1099,420,0,Delivered,Credit card,CUS-1011,Online store
+ORD-10359,Hydrating serum,Beauty,2026-03-28,3,1099,420,0,Delivered,Cash on delivery,CUS-1372,Online store
+ORD-10380,Ceramic mug set,Home & Living,2026-03-28,2,799,340,160,Delivered,UPI,CUS-1396,Marketplace
+ORD-10287,Classic sneakers,Fashion,2026-03-29,1,2999,1550,0,Delivered,UPI,CUS-1384,Marketplace
+ORD-10292,Classic sneakers,Fashion,2026-03-29,2,2999,1550,0,Delivered,UPI,CUS-1203,Online store
+ORD-10304,Desk lamp,Home & Living,2026-03-29,1,1699,750,0,Delivered,Wallet,CUS-1077,Online store
+ORD-10321,Cotton essentials tee,Fashion,2026-03-29,2,899,340,0,Delivered,Credit card,CUS-1186,Social commerce
+ORD-10348,Desk lamp,Home & Living,2026-03-29,3,1699,750,0,Delivered,Debit card,CUS-1442,Online store
+ORD-10361,Travel grooming kit,Beauty,2026-03-29,2,1499,650,0,Cancelled,Wallet,CUS-1279,Marketplace
+ORD-10412,Wireless earbuds,Electronics,2026-03-29,3,2499,1290,0,Pending,Debit card,CUS-1368,Social commerce
+ORD-10435,USB-C power bank,Electronics,2026-03-29,1,1499,720,0,Delivered,Debit card,CUS-1317,Social commerce
+ORD-10452,Hydrating serum,Beauty,2026-03-29,1,1099,420,0,Delivered,Wallet,CUS-1020,Online store
+ORD-10453,Smartwatch,Electronics,2026-03-29,3,3999,2200,0,Delivered,Wallet,CUS-1061,Online store
+ORD-10302,Hydrating serum,Beauty,2026-03-30,1,1099,420,110,Delivered,Cash on delivery,CUS-1139,Online store
+ORD-10303,Ceramic mug set,Home & Living,2026-03-30,3,799,340,0,Delivered,Wallet,CUS-1375,Marketplace
+ORD-10320,Smartwatch,Electronics,2026-03-30,2,3999,2200,0,Delivered,Wallet,CUS-1463,Social commerce
+ORD-10351,Everyday backpack,Fashion,2026-03-30,3,1999,880,600,Cancelled,UPI,CUS-1377,Marketplace
+ORD-10373,Desk lamp,Home & Living,2026-03-30,3,1699,750,0,Delivered,UPI,CUS-1025,Social commerce
+ORD-10387,Glass water bottle,Home & Living,2026-03-30,1,699,240,0,Delivered,UPI,CUS-1217,Online store
+ORD-10396,Hydrating serum,Beauty,2026-03-30,2,1099,420,220,Delivered,Wallet,CUS-1026,Marketplace
+ORD-10400,Travel grooming kit,Beauty,2026-03-30,3,1499,650,0,Delivered,Credit card,CUS-1308,Online store
+ORD-10402,Glass water bottle,Home & Living,2026-03-30,1,699,240,70,Delivered,Cash on delivery,CUS-1298,Online store
+ORD-10417,Travel grooming kit,Beauty,2026-03-30,2,1499,650,300,Delivered,Credit card,CUS-1471,Marketplace
+ORD-10419,Leather card holder,Accessories,2026-03-30,3,849,280,0,Returned,Cash on delivery,CUS-1309,Online store
+ORD-10426,Bluetooth speaker,Electronics,2026-03-30,1,1899,900,0,Delivered,Wallet,CUS-1004,Social commerce
+ORD-10369,Desk lamp,Home & Living,2026-03-31,1,1699,750,0,Delivered,Cash on delivery,CUS-1351,Marketplace
+ORD-10375,Ceramic mug set,Home & Living,2026-03-31,1,799,340,80,Delivered,Wallet,CUS-1454,Online store
+ORD-10434,Leather card holder,Accessories,2026-03-31,1,849,280,85,Returned,Wallet,CUS-1034,Social commerce
+ORD-10479,Desk lamp,Home & Living,2026-04-01,1,1699,750,170,Delivered,Wallet,CUS-1340,Online store
+ORD-10489,Cotton essentials tee,Fashion,2026-04-01,2,899,340,0,Delivered,Cash on delivery,CUS-1230,Online store
+ORD-10539,Classic sneakers,Fashion,2026-04-01,2,2999,1550,0,Delivered,Credit card,CUS-1145,Online store
+ORD-10576,Bluetooth speaker,Electronics,2026-04-01,1,1899,900,0,Delivered,UPI,CUS-1199,Marketplace
+ORD-10617,Daily skincare kit,Beauty,2026-04-01,2,1299,500,0,Delivered,Credit card,CUS-1182,Social commerce
+ORD-10634,USB-C power bank,Electronics,2026-04-01,2,1499,720,300,Delivered,Debit card,CUS-1406,Marketplace
+ORD-10640,Glass water bottle,Home & Living,2026-04-01,1,699,240,0,Delivered,Wallet,CUS-1284,Social commerce
+ORD-10469,USB-C power bank,Electronics,2026-04-02,3,1499,720,0,Delivered,Cash on delivery,CUS-1315,Marketplace
+ORD-10472,USB-C power bank,Electronics,2026-04-02,2,1499,720,0,Delivered,Wallet,CUS-1164,Marketplace
+ORD-10500,Bluetooth speaker,Electronics,2026-04-02,3,1899,900,0,Delivered,Debit card,CUS-1462,Social commerce
+ORD-10538,Polarized sunglasses,Accessories,2026-04-02,1,1599,670,0,Delivered,Cash on delivery,CUS-1431,Online store
+ORD-10570,Glass water bottle,Home & Living,2026-04-02,2,699,240,0,Delivered,Wallet,CUS-1016,Online store
+ORD-10599,Classic sneakers,Fashion,2026-04-02,1,2999,1550,300,Delivered,Debit card,CUS-1174,Social commerce
+ORD-10643,Bluetooth speaker,Electronics,2026-04-02,2,1899,900,0,Cancelled,Wallet,CUS-1157,Social commerce
+ORD-10503,Polarized sunglasses,Accessories,2026-04-03,2,1599,670,0,Delivered,Wallet,CUS-1447,Social commerce
+ORD-10518,Cotton essentials tee,Fashion,2026-04-03,1,899,340,90,Delivered,Cash on delivery,CUS-1332,Online store
+ORD-10537,USB-C power bank,Electronics,2026-04-03,1,1499,720,0,Delivered,Wallet,CUS-1116,Social commerce
+ORD-10565,Desk lamp,Home & Living,2026-04-03,2,1699,750,0,Delivered,Cash on delivery,CUS-1469,Online store
+ORD-10618,Everyday backpack,Fashion,2026-04-03,1,1999,880,200,Delivered,Credit card,CUS-1441,Social commerce
+ORD-10641,Everyday backpack,Fashion,2026-04-03,2,1999,880,400,Delivered,Credit card,CUS-1182,Marketplace
+ORD-10475,Desk lamp,Home & Living,2026-04-04,1,1699,750,170,Delivered,Credit card,CUS-1133,Social commerce
+ORD-10543,Travel grooming kit,Beauty,2026-04-04,3,1499,650,0,Delivered,Wallet,CUS-1323,Social commerce
+ORD-10575,Canvas tote,Accessories,2026-04-04,2,599,200,0,Delivered,Cash on delivery,CUS-1071,Marketplace
+ORD-10584,Polarized sunglasses,Accessories,2026-04-04,2,1599,670,0,Delivered,Cash on delivery,CUS-1052,Social commerce
+ORD-10590,Desk lamp,Home & Living,2026-04-04,3,1699,750,0,Delivered,Credit card,CUS-1085,Social commerce
+ORD-10551,Classic sneakers,Fashion,2026-04-05,1,2999,1550,0,Delivered,Cash on delivery,CUS-1317,Social commerce
+ORD-10588,Travel grooming kit,Beauty,2026-04-05,1,1499,650,0,Delivered,UPI,CUS-1071,Social commerce
+ORD-10598,Hydrating serum,Beauty,2026-04-05,2,1099,420,220,Delivered,Wallet,CUS-1272,Marketplace
+ORD-10608,Desk lamp,Home & Living,2026-04-05,1,1699,750,0,Delivered,Cash on delivery,CUS-1149,Marketplace
+ORD-10612,Glass water bottle,Home & Living,2026-04-05,3,699,240,0,Delivered,Debit card,CUS-1302,Marketplace
+ORD-10629,Travel grooming kit,Beauty,2026-04-05,2,1499,650,0,Delivered,UPI,CUS-1332,Online store
+ORD-10509,Leather card holder,Accessories,2026-04-06,3,849,280,0,Delivered,Credit card,CUS-1132,Social commerce
+ORD-10514,Wireless earbuds,Electronics,2026-04-06,2,2499,1290,0,Delivered,Credit card,CUS-1134,Marketplace
+ORD-10552,USB-C power bank,Electronics,2026-04-06,3,1499,720,0,Delivered,Wallet,CUS-1434,Social commerce
+ORD-10596,Travel grooming kit,Beauty,2026-04-06,1,1499,650,0,Delivered,Cash on delivery,CUS-1165,Online store
+ORD-10510,Canvas tote,Accessories,2026-04-07,1,599,200,0,Delivered,Credit card,CUS-1375,Social commerce
+ORD-10524,Classic sneakers,Fashion,2026-04-07,2,2999,1550,0,Delivered,UPI,CUS-1017,Online store
+ORD-10536,Daily skincare kit,Beauty,2026-04-07,1,1299,500,0,Delivered,Wallet,CUS-1419,Online store
+ORD-10555,Daily skincare kit,Beauty,2026-04-07,2,1299,500,0,Pending,Cash on delivery,CUS-1448,Marketplace
+ORD-10559,Classic sneakers,Fashion,2026-04-07,1,2999,1550,300,Delivered,UPI,CUS-1214,Online store
+ORD-10614,Everyday backpack,Fashion,2026-04-07,2,1999,880,0,Pending,Debit card,CUS-1111,Online store
+ORD-10626,Travel grooming kit,Beauty,2026-04-07,1,1499,650,0,Delivered,Wallet,CUS-1209,Marketplace
+ORD-10636,Glass water bottle,Home & Living,2026-04-07,2,699,240,140,Delivered,Debit card,CUS-1345,Online store
+ORD-10513,Polarized sunglasses,Accessories,2026-04-08,1,1599,670,0,Delivered,Wallet,CUS-1056,Social commerce
+ORD-10542,Wireless earbuds,Electronics,2026-04-08,1,2499,1290,0,Delivered,UPI,CUS-1271,Marketplace
+ORD-10544,Wireless earbuds,Electronics,2026-04-08,1,2499,1290,250,Delivered,Debit card,CUS-1041,Marketplace
+ORD-10600,Everyday backpack,Fashion,2026-04-08,3,1999,880,0,Delivered,Credit card,CUS-1005,Online store
+ORD-10486,Cotton essentials tee,Fashion,2026-04-09,3,899,340,270,Delivered,Wallet,CUS-1294,Marketplace
+ORD-10594,Bluetooth speaker,Electronics,2026-04-09,2,1899,900,0,Delivered,Debit card,CUS-1156,Marketplace
+ORD-10624,Polarized sunglasses,Accessories,2026-04-09,2,1599,670,0,Delivered,Credit card,CUS-1434,Social commerce
+ORD-10474,Classic sneakers,Fashion,2026-04-10,1,2999,1550,0,Delivered,Debit card,CUS-1035,Social commerce
+ORD-10477,Hydrating serum,Beauty,2026-04-10,3,1099,420,330,Delivered,Credit card,CUS-1040,Online store
+ORD-10480,Desk lamp,Home & Living,2026-04-10,3,1699,750,510,Delivered,Debit card,CUS-1394,Marketplace
+ORD-10494,Polarized sunglasses,Accessories,2026-04-10,3,1599,670,480,Delivered,Credit card,CUS-1267,Marketplace
+ORD-10507,Ceramic mug set,Home & Living,2026-04-10,2,799,340,160,Returned,Wallet,CUS-1396,Social commerce
+ORD-10519,Polarized sunglasses,Accessories,2026-04-10,2,1599,670,0,Delivered,UPI,CUS-1105,Marketplace
+ORD-10579,Wireless earbuds,Electronics,2026-04-10,1,2499,1290,250,Delivered,UPI,CUS-1316,Social commerce
+ORD-10615,Polarized sunglasses,Accessories,2026-04-10,1,1599,670,0,Pending,Credit card,CUS-1447,Online store
+ORD-10631,Travel grooming kit,Beauty,2026-04-10,1,1499,650,0,Delivered,Credit card,CUS-1450,Online store
+ORD-10456,USB-C power bank,Electronics,2026-04-11,1,1499,720,0,Delivered,UPI,CUS-1222,Marketplace
+ORD-10458,Everyday backpack,Fashion,2026-04-11,1,1999,880,200,Delivered,Debit card,CUS-1369,Marketplace
+ORD-10465,Cotton essentials tee,Fashion,2026-04-11,1,899,340,0,Delivered,UPI,CUS-1129,Online store
+ORD-10485,Daily skincare kit,Beauty,2026-04-11,2,1299,500,0,Delivered,UPI,CUS-1023,Social commerce
+ORD-10521,Leather card holder,Accessories,2026-04-11,3,849,280,255,Delivered,Cash on delivery,CUS-1147,Marketplace
+ORD-10523,Cotton essentials tee,Fashion,2026-04-11,3,899,340,0,Delivered,Credit card,CUS-1011,Marketplace
+ORD-10545,Canvas tote,Accessories,2026-04-11,1,599,200,0,Pending,Credit card,CUS-1416,Online store
+ORD-10613,Travel grooming kit,Beauty,2026-04-11,2,1499,650,0,Pending,UPI,CUS-1017,Marketplace
+ORD-10455,Polarized sunglasses,Accessories,2026-04-12,3,1599,670,0,Delivered,Credit card,CUS-1033,Social commerce
+ORD-10490,Everyday backpack,Fashion,2026-04-12,3,1999,880,600,Delivered,UPI,CUS-1047,Social commerce
+ORD-10530,Wireless earbuds,Electronics,2026-04-12,2,2499,1290,500,Delivered,Wallet,CUS-1409,Marketplace
+ORD-10460,Canvas tote,Accessories,2026-04-13,2,599,200,120,Pending,Wallet,CUS-1272,Social commerce
+ORD-10462,Smartwatch,Electronics,2026-04-13,3,3999,2200,0,Cancelled,UPI,CUS-1299,Social commerce
+ORD-10468,Polarized sunglasses,Accessories,2026-04-13,3,1599,670,480,Delivered,Cash on delivery,CUS-1365,Social commerce
+ORD-10516,Leather card holder,Accessories,2026-04-13,2,849,280,170,Delivered,Cash on delivery,CUS-1392,Marketplace
+ORD-10532,USB-C power bank,Electronics,2026-04-13,1,1499,720,0,Delivered,Debit card,CUS-1262,Social commerce
+ORD-10558,Everyday backpack,Fashion,2026-04-13,3,1999,880,0,Delivered,Cash on delivery,CUS-1138,Marketplace
+ORD-10572,Wireless earbuds,Electronics,2026-04-13,2,2499,1290,500,Pending,Credit card,CUS-1237,Online store
+ORD-10605,Cotton essentials tee,Fashion,2026-04-13,1,899,340,0,Delivered,Debit card,CUS-1087,Online store
+ORD-10606,Bluetooth speaker,Electronics,2026-04-13,1,1899,900,190,Delivered,Wallet,CUS-1011,Marketplace
+ORD-10633,Cotton essentials tee,Fashion,2026-04-13,2,899,340,0,Delivered,UPI,CUS-1140,Marketplace
+ORD-10635,Glass water bottle,Home & Living,2026-04-13,1,699,240,0,Cancelled,Wallet,CUS-1033,Online store
+ORD-10478,Leather card holder,Accessories,2026-04-14,3,849,280,0,Delivered,Debit card,CUS-1398,Marketplace
+ORD-10481,Smartwatch,Electronics,2026-04-14,3,3999,2200,0,Delivered,Cash on delivery,CUS-1136,Social commerce
+ORD-10511,Polarized sunglasses,Accessories,2026-04-14,1,1599,670,0,Returned,Cash on delivery,CUS-1185,Social commerce
+ORD-10515,Leather card holder,Accessories,2026-04-14,3,849,280,0,Delivered,Wallet,CUS-1038,Online store
+ORD-10535,Daily skincare kit,Beauty,2026-04-14,3,1299,500,0,Delivered,Credit card,CUS-1018,Social commerce
+ORD-10564,Bluetooth speaker,Electronics,2026-04-14,3,1899,900,570,Pending,Debit card,CUS-1464,Marketplace
+ORD-10638,Wireless earbuds,Electronics,2026-04-14,3,2499,1290,0,Delivered,Cash on delivery,CUS-1189,Online store
+ORD-10644,USB-C power bank,Electronics,2026-04-14,3,1499,720,450,Delivered,Cash on delivery,CUS-1223,Online store
+ORD-10557,Ceramic mug set,Home & Living,2026-04-15,3,799,340,0,Returned,Wallet,CUS-1161,Online store
+ORD-10586,Glass water bottle,Home & Living,2026-04-15,1,699,240,0,Delivered,Debit card,CUS-1240,Social commerce
+ORD-10593,Glass water bottle,Home & Living,2026-04-15,2,699,240,140,Delivered,UPI,CUS-1045,Social commerce
+ORD-10602,Everyday backpack,Fashion,2026-04-15,3,1999,880,0,Delivered,Credit card,CUS-1165,Marketplace
+ORD-10611,Bluetooth speaker,Electronics,2026-04-15,2,1899,900,0,Delivered,Wallet,CUS-1433,Social commerce
+ORD-10621,Travel grooming kit,Beauty,2026-04-15,2,1499,650,300,Delivered,Wallet,CUS-1262,Online store
+ORD-10457,Glass water bottle,Home & Living,2026-04-16,3,699,240,0,Delivered,Debit card,CUS-1436,Online store
+ORD-10496,Everyday backpack,Fashion,2026-04-16,3,1999,880,0,Delivered,Debit card,CUS-1313,Marketplace
+ORD-10550,Glass water bottle,Home & Living,2026-04-16,3,699,240,0,Delivered,Cash on delivery,CUS-1430,Social commerce
+ORD-10562,Hydrating serum,Beauty,2026-04-16,3,1099,420,330,Delivered,Debit card,CUS-1309,Online store
+ORD-10580,Everyday backpack,Fashion,2026-04-16,1,1999,880,200,Delivered,Credit card,CUS-1320,Online store
+ORD-10585,Leather card holder,Accessories,2026-04-16,2,849,280,0,Delivered,Wallet,CUS-1160,Marketplace
+ORD-10625,Glass water bottle,Home & Living,2026-04-16,3,699,240,0,Pending,UPI,CUS-1069,Online store
+ORD-10632,Bluetooth speaker,Electronics,2026-04-16,1,1899,900,190,Delivered,Wallet,CUS-1068,Social commerce
+ORD-10637,Polarized sunglasses,Accessories,2026-04-16,1,1599,670,160,Delivered,UPI,CUS-1213,Online store
+ORD-10491,Wireless earbuds,Electronics,2026-04-17,3,2499,1290,0,Delivered,UPI,CUS-1147,Marketplace
+ORD-10525,Desk lamp,Home & Living,2026-04-17,3,1699,750,0,Delivered,Cash on delivery,CUS-1309,Online store
+ORD-10566,Glass water bottle,Home & Living,2026-04-17,1,699,240,0,Delivered,UPI,CUS-1450,Social commerce
+ORD-10571,Travel grooming kit,Beauty,2026-04-17,3,1499,650,0,Delivered,Cash on delivery,CUS-1467,Online store
+ORD-10573,Polarized sunglasses,Accessories,2026-04-17,1,1599,670,160,Delivered,Debit card,CUS-1097,Marketplace
+ORD-10577,Smartwatch,Electronics,2026-04-17,3,3999,2200,1200,Delivered,Wallet,CUS-1333,Social commerce
+ORD-10589,Leather card holder,Accessories,2026-04-17,1,849,280,0,Delivered,Debit card,CUS-1038,Online store
+ORD-10473,Polarized sunglasses,Accessories,2026-04-18,2,1599,670,0,Pending,Credit card,CUS-1112,Marketplace
+ORD-10484,Hydrating serum,Beauty,2026-04-18,2,1099,420,220,Delivered,Credit card,CUS-1238,Social commerce
+ORD-10520,Everyday backpack,Fashion,2026-04-18,2,1999,880,0,Delivered,Debit card,CUS-1097,Online store
+ORD-10528,Cotton essentials tee,Fashion,2026-04-18,1,899,340,0,Delivered,Wallet,CUS-1372,Online store
+ORD-10483,Classic sneakers,Fashion,2026-04-19,2,2999,1550,0,Delivered,UPI,CUS-1164,Social commerce
+ORD-10488,Leather card holder,Accessories,2026-04-19,2,849,280,0,Delivered,Cash on delivery,CUS-1181,Marketplace
+ORD-10512,Cotton essentials tee,Fashion,2026-04-19,1,899,340,0,Pending,Credit card,CUS-1478,Online store
+ORD-10522,Daily skincare kit,Beauty,2026-04-19,2,1299,500,0,Delivered,UPI,CUS-1095,Social commerce
+ORD-10527,Classic sneakers,Fashion,2026-04-19,1,2999,1550,300,Delivered,Cash on delivery,CUS-1310,Online store
+ORD-10540,Polarized sunglasses,Accessories,2026-04-19,1,1599,670,0,Delivered,Cash on delivery,CUS-1186,Online store
+ORD-10568,Classic sneakers,Fashion,2026-04-19,1,2999,1550,300,Delivered,Credit card,CUS-1030,Marketplace
+ORD-10604,Daily skincare kit,Beauty,2026-04-19,1,1299,500,0,Delivered,Debit card,CUS-1088,Social commerce
+ORD-10619,Smartwatch,Electronics,2026-04-19,1,3999,2200,0,Delivered,Credit card,CUS-1154,Social commerce
+ORD-10630,Polarized sunglasses,Accessories,2026-04-19,2,1599,670,320,Cancelled,Credit card,CUS-1036,Marketplace
+ORD-10476,Glass water bottle,Home & Living,2026-04-20,1,699,240,0,Delivered,Credit card,CUS-1332,Social commerce
+ORD-10493,Travel grooming kit,Beauty,2026-04-20,3,1499,650,0,Delivered,Credit card,CUS-1022,Online store
+ORD-10504,Cotton essentials tee,Fashion,2026-04-20,1,899,340,90,Delivered,Credit card,CUS-1443,Online store
+ORD-10541,Smartwatch,Electronics,2026-04-20,3,3999,2200,0,Delivered,Credit card,CUS-1424,Online store
+ORD-10546,Desk lamp,Home & Living,2026-04-20,3,1699,750,0,Delivered,Debit card,CUS-1053,Social commerce
+ORD-10471,Travel grooming kit,Beauty,2026-04-21,2,1499,650,300,Delivered,UPI,CUS-1055,Online store
+ORD-10549,Hydrating serum,Beauty,2026-04-21,1,1099,420,0,Delivered,Debit card,CUS-1473,Marketplace
+ORD-10563,Classic sneakers,Fashion,2026-04-21,3,2999,1550,900,Returned,Wallet,CUS-1185,Online store
+ORD-10583,USB-C power bank,Electronics,2026-04-21,3,1499,720,0,Delivered,Debit card,CUS-1388,Online store
+ORD-10603,Glass water bottle,Home & Living,2026-04-21,3,699,240,0,Pending,UPI,CUS-1001,Online store
+ORD-10639,Desk lamp,Home & Living,2026-04-21,2,1699,750,0,Delivered,Wallet,CUS-1461,Online store
+ORD-10464,Wireless earbuds,Electronics,2026-04-22,1,2499,1290,0,Pending,Cash on delivery,CUS-1288,Marketplace
+ORD-10517,Classic sneakers,Fashion,2026-04-22,3,2999,1550,900,Delivered,Credit card,CUS-1129,Marketplace
+ORD-10567,Cotton essentials tee,Fashion,2026-04-22,3,899,340,0,Delivered,UPI,CUS-1128,Marketplace
+ORD-10587,Hydrating serum,Beauty,2026-04-22,3,1099,420,330,Delivered,Wallet,CUS-1178,Marketplace
+ORD-10595,Everyday backpack,Fashion,2026-04-22,1,1999,880,0,Delivered,UPI,CUS-1229,Marketplace
+ORD-10506,Ceramic mug set,Home & Living,2026-04-23,2,799,340,0,Delivered,Cash on delivery,CUS-1418,Online store
+ORD-10533,Everyday backpack,Fashion,2026-04-23,2,1999,880,0,Delivered,Credit card,CUS-1448,Online store
+ORD-10597,Polarized sunglasses,Accessories,2026-04-23,2,1599,670,0,Delivered,Debit card,CUS-1190,Marketplace
+ORD-10627,Canvas tote,Accessories,2026-04-23,1,599,200,0,Returned,Cash on delivery,CUS-1156,Online store
+ORD-10508,Hydrating serum,Beauty,2026-04-24,3,1099,420,330,Delivered,Credit card,CUS-1047,Marketplace
+ORD-10531,Cotton essentials tee,Fashion,2026-04-24,2,899,340,180,Delivered,UPI,CUS-1095,Marketplace
+ORD-10547,Canvas tote,Accessories,2026-04-24,2,599,200,0,Delivered,Debit card,CUS-1246,Social commerce
+ORD-10620,Cotton essentials tee,Fashion,2026-04-24,2,899,340,180,Returned,Debit card,CUS-1400,Online store
+ORD-10642,Classic sneakers,Fashion,2026-04-24,1,2999,1550,0,Delivered,Wallet,CUS-1282,Marketplace
+ORD-10646,Polarized sunglasses,Accessories,2026-04-24,2,1599,670,0,Delivered,UPI,CUS-1201,Social commerce
+ORD-10461,Wireless earbuds,Electronics,2026-04-25,2,2499,1290,500,Delivered,UPI,CUS-1422,Online store
+ORD-10495,Smartwatch,Electronics,2026-04-25,3,3999,2200,0,Delivered,UPI,CUS-1095,Social commerce
+ORD-10499,Classic sneakers,Fashion,2026-04-25,2,2999,1550,0,Delivered,Wallet,CUS-1260,Marketplace
+ORD-10526,Ceramic mug set,Home & Living,2026-04-25,2,799,340,0,Delivered,UPI,CUS-1076,Marketplace
+ORD-10561,Everyday backpack,Fashion,2026-04-25,3,1999,880,0,Delivered,Cash on delivery,CUS-1275,Social commerce
+ORD-10574,Travel grooming kit,Beauty,2026-04-25,2,1499,650,0,Delivered,Credit card,CUS-1467,Online store
+ORD-10581,Canvas tote,Accessories,2026-04-25,1,599,200,0,Delivered,Credit card,CUS-1390,Online store
+ORD-10591,Canvas tote,Accessories,2026-04-25,3,599,200,180,Delivered,Debit card,CUS-1141,Marketplace
+ORD-10459,Ceramic mug set,Home & Living,2026-04-26,3,799,340,0,Delivered,UPI,CUS-1056,Online store
+ORD-10505,USB-C power bank,Electronics,2026-04-26,2,1499,720,300,Delivered,Debit card,CUS-1040,Social commerce
+ORD-10529,Wireless earbuds,Electronics,2026-04-26,3,2499,1290,0,Delivered,UPI,CUS-1183,Social commerce
+ORD-10534,Glass water bottle,Home & Living,2026-04-26,2,699,240,0,Delivered,Credit card,CUS-1143,Social commerce
+ORD-10578,Leather card holder,Accessories,2026-04-26,3,849,280,255,Delivered,Wallet,CUS-1146,Social commerce
+ORD-10607,Leather card holder,Accessories,2026-04-26,2,849,280,170,Delivered,Credit card,CUS-1356,Online store
+ORD-10610,Daily skincare kit,Beauty,2026-04-26,1,1299,500,0,Delivered,UPI,CUS-1350,Social commerce
+ORD-10622,Travel grooming kit,Beauty,2026-04-26,3,1499,650,0,Pending,Wallet,CUS-1094,Marketplace
+ORD-10645,Desk lamp,Home & Living,2026-04-26,3,1699,750,510,Delivered,Credit card,CUS-1221,Online store
+ORD-10463,Glass water bottle,Home & Living,2026-04-27,2,699,240,140,Delivered,Debit card,CUS-1382,Online store
+ORD-10466,USB-C power bank,Electronics,2026-04-27,1,1499,720,0,Delivered,Cash on delivery,CUS-1127,Marketplace
+ORD-10482,Polarized sunglasses,Accessories,2026-04-27,1,1599,670,0,Delivered,Wallet,CUS-1232,Online store
+ORD-10487,Bluetooth speaker,Electronics,2026-04-27,3,1899,900,0,Delivered,Debit card,CUS-1429,Social commerce
+ORD-10502,Travel grooming kit,Beauty,2026-04-27,2,1499,650,0,Pending,Cash on delivery,CUS-1120,Social commerce
+ORD-10548,Ceramic mug set,Home & Living,2026-04-27,1,799,340,0,Delivered,Wallet,CUS-1420,Online store
+ORD-10554,Everyday backpack,Fashion,2026-04-27,2,1999,880,400,Delivered,Debit card,CUS-1211,Social commerce
+ORD-10601,Wireless earbuds,Electronics,2026-04-27,2,2499,1290,500,Delivered,Debit card,CUS-1027,Social commerce
+ORD-10609,Canvas tote,Accessories,2026-04-27,3,599,200,0,Cancelled,Wallet,CUS-1058,Online store
+ORD-10623,Leather card holder,Accessories,2026-04-27,2,849,280,0,Delivered,Cash on delivery,CUS-1206,Marketplace
+ORD-10492,Canvas tote,Accessories,2026-04-28,1,599,200,0,Delivered,UPI,CUS-1480,Social commerce
+ORD-10497,Cotton essentials tee,Fashion,2026-04-28,2,899,340,0,Delivered,UPI,CUS-1031,Online store
+ORD-10560,Glass water bottle,Home & Living,2026-04-28,3,699,240,0,Pending,Wallet,CUS-1378,Online store
+ORD-10592,Travel grooming kit,Beauty,2026-04-28,2,1499,650,0,Delivered,Wallet,CUS-1330,Online store
+ORD-10501,Canvas tote,Accessories,2026-04-29,3,599,200,0,Delivered,Credit card,CUS-1316,Marketplace
+ORD-10569,Glass water bottle,Home & Living,2026-04-29,2,699,240,0,Delivered,Debit card,CUS-1073,Online store
+ORD-10582,Cotton essentials tee,Fashion,2026-04-29,3,899,340,0,Delivered,Cash on delivery,CUS-1069,Online store
+ORD-10467,Travel grooming kit,Beauty,2026-04-30,2,1499,650,0,Delivered,Debit card,CUS-1351,Online store
+ORD-10470,Cotton essentials tee,Fashion,2026-04-30,2,899,340,0,Delivered,Wallet,CUS-1326,Social commerce
+ORD-10498,Ceramic mug set,Home & Living,2026-04-30,2,799,340,160,Delivered,Wallet,CUS-1166,Marketplace
+ORD-10553,Glass water bottle,Home & Living,2026-04-30,3,699,240,210,Delivered,UPI,CUS-1272,Online store
+ORD-10556,Desk lamp,Home & Living,2026-04-30,3,1699,750,510,Delivered,UPI,CUS-1120,Marketplace
+ORD-10616,Canvas tote,Accessories,2026-04-30,2,599,200,0,Delivered,Credit card,CUS-1402,Social commerce
+ORD-10628,Canvas tote,Accessories,2026-04-30,3,599,200,0,Delivered,Cash on delivery,CUS-1196,Marketplace
+ORD-10730,Ceramic mug set,Home & Living,2026-05-01,1,799,340,0,Delivered,Credit card,CUS-1301,Social commerce
+ORD-10776,Cotton essentials tee,Fashion,2026-05-01,3,899,340,0,Cancelled,UPI,CUS-1351,Social commerce
+ORD-10806,Wireless earbuds,Electronics,2026-05-01,2,2499,1290,500,Delivered,Wallet,CUS-1207,Online store
+ORD-10815,Daily skincare kit,Beauty,2026-05-01,3,1299,500,0,Delivered,Credit card,CUS-1080,Online store
+ORD-10818,Polarized sunglasses,Accessories,2026-05-01,1,1599,670,0,Delivered,Cash on delivery,CUS-1054,Marketplace
+ORD-10829,Classic sneakers,Fashion,2026-05-01,2,2999,1550,600,Delivered,Credit card,CUS-1025,Marketplace
+ORD-10836,Cotton essentials tee,Fashion,2026-05-01,2,899,340,0,Delivered,Cash on delivery,CUS-1364,Marketplace
+ORD-10665,Canvas tote,Accessories,2026-05-02,2,599,200,0,Delivered,Wallet,CUS-1430,Marketplace
+ORD-10678,Smartwatch,Electronics,2026-05-02,3,3999,2200,0,Delivered,Cash on delivery,CUS-1166,Marketplace
+ORD-10693,Canvas tote,Accessories,2026-05-02,3,599,200,180,Delivered,Wallet,CUS-1322,Marketplace
+ORD-10700,Desk lamp,Home & Living,2026-05-02,3,1699,750,0,Delivered,Wallet,CUS-1161,Marketplace
+ORD-10716,Cotton essentials tee,Fashion,2026-05-02,2,899,340,0,Delivered,Credit card,CUS-1413,Marketplace
+ORD-10775,Everyday backpack,Fashion,2026-05-02,2,1999,880,0,Delivered,Credit card,CUS-1082,Marketplace
+ORD-10802,Wireless earbuds,Electronics,2026-05-02,2,2499,1290,0,Pending,Debit card,CUS-1050,Marketplace
+ORD-10851,Everyday backpack,Fashion,2026-05-02,2,1999,880,0,Delivered,UPI,CUS-1175,Online store
+ORD-10853,Daily skincare kit,Beauty,2026-05-02,1,1299,500,0,Delivered,Credit card,CUS-1340,Marketplace
+ORD-10795,Travel grooming kit,Beauty,2026-05-03,3,1499,650,0,Delivered,Credit card,CUS-1023,Social commerce
+ORD-10801,Polarized sunglasses,Accessories,2026-05-03,1,1599,670,160,Delivered,Debit card,CUS-1159,Online store
+ORD-10757,Travel grooming kit,Beauty,2026-05-04,2,1499,650,0,Delivered,Credit card,CUS-1065,Online store
+ORD-10791,Classic sneakers,Fashion,2026-05-04,3,2999,1550,0,Delivered,Debit card,CUS-1318,Online store
+ORD-10797,Wireless earbuds,Electronics,2026-05-04,3,2499,1290,0,Returned,Credit card,CUS-1139,Social commerce
+ORD-10831,Canvas tote,Accessories,2026-05-04,3,599,200,0,Pending,UPI,CUS-1141,Marketplace
+ORD-10650,Canvas tote,Accessories,2026-05-05,1,599,200,0,Delivered,UPI,CUS-1092,Marketplace
+ORD-10660,Classic sneakers,Fashion,2026-05-05,2,2999,1550,600,Delivered,Debit card,CUS-1236,Social commerce
+ORD-10708,Hydrating serum,Beauty,2026-05-05,2,1099,420,0,Delivered,Credit card,CUS-1245,Social commerce
+ORD-10721,Desk lamp,Home & Living,2026-05-05,2,1699,750,0,Delivered,Credit card,CUS-1264,Social commerce
+ORD-10736,Wireless earbuds,Electronics,2026-05-05,1,2499,1290,0,Delivered,Wallet,CUS-1176,Marketplace
+ORD-10755,Hydrating serum,Beauty,2026-05-05,1,1099,420,0,Delivered,Wallet,CUS-1241,Social commerce
+ORD-10781,Wireless earbuds,Electronics,2026-05-05,1,2499,1290,250,Delivered,UPI,CUS-1313,Online store
+ORD-10798,Everyday backpack,Fashion,2026-05-05,1,1999,880,0,Delivered,Wallet,CUS-1287,Online store
+ORD-10822,Classic sneakers,Fashion,2026-05-05,3,2999,1550,0,Delivered,Wallet,CUS-1425,Online store
+ORD-10688,USB-C power bank,Electronics,2026-05-06,1,1499,720,0,Delivered,Wallet,CUS-1472,Marketplace
+ORD-10835,Canvas tote,Accessories,2026-05-06,2,599,200,0,Delivered,Wallet,CUS-1359,Marketplace
+ORD-10669,Polarized sunglasses,Accessories,2026-05-07,3,1599,670,0,Cancelled,Debit card,CUS-1251,Social commerce
+ORD-10684,Desk lamp,Home & Living,2026-05-07,3,1699,750,510,Cancelled,Cash on delivery,CUS-1159,Social commerce
+ORD-10703,Glass water bottle,Home & Living,2026-05-07,3,699,240,210,Delivered,UPI,CUS-1375,Online store
+ORD-10723,Wireless earbuds,Electronics,2026-05-07,3,2499,1290,0,Delivered,Credit card,CUS-1117,Social commerce
+ORD-10740,Classic sneakers,Fashion,2026-05-07,2,2999,1550,0,Delivered,Wallet,CUS-1140,Marketplace
+ORD-10762,Ceramic mug set,Home & Living,2026-05-07,3,799,340,240,Delivered,Debit card,CUS-1069,Online store
+ORD-10768,Bluetooth speaker,Electronics,2026-05-07,3,1899,900,570,Delivered,Wallet,CUS-1310,Online store
+ORD-10856,Glass water bottle,Home & Living,2026-05-07,3,699,240,210,Delivered,Wallet,CUS-1462,Marketplace
+ORD-10867,Smartwatch,Electronics,2026-05-07,1,3999,2200,0,Delivered,Debit card,CUS-1215,Online store
+ORD-10662,Bluetooth speaker,Electronics,2026-05-08,1,1899,900,0,Delivered,Wallet,CUS-1210,Marketplace
+ORD-10670,Ceramic mug set,Home & Living,2026-05-08,1,799,340,0,Delivered,UPI,CUS-1020,Marketplace
+ORD-10679,Classic sneakers,Fashion,2026-05-08,3,2999,1550,0,Delivered,Wallet,CUS-1266,Marketplace
+ORD-10702,Cotton essentials tee,Fashion,2026-05-08,2,899,340,180,Returned,UPI,CUS-1413,Marketplace
+ORD-10741,Canvas tote,Accessories,2026-05-08,2,599,200,0,Delivered,Debit card,CUS-1375,Social commerce
+ORD-10855,Canvas tote,Accessories,2026-05-08,1,599,200,0,Delivered,Credit card,CUS-1058,Online store
+ORD-10861,Polarized sunglasses,Accessories,2026-05-08,1,1599,670,0,Delivered,Cash on delivery,CUS-1235,Marketplace
+ORD-10657,Hydrating serum,Beauty,2026-05-09,1,1099,420,0,Delivered,Wallet,CUS-1430,Online store
+ORD-10686,Cotton essentials tee,Fashion,2026-05-09,3,899,340,270,Delivered,UPI,CUS-1290,Online store
+ORD-10712,Ceramic mug set,Home & Living,2026-05-09,2,799,340,0,Delivered,Debit card,CUS-1028,Online store
+ORD-10817,Hydrating serum,Beauty,2026-05-09,2,1099,420,0,Returned,UPI,CUS-1402,Marketplace
+ORD-10821,Wireless earbuds,Electronics,2026-05-09,3,2499,1290,0,Delivered,Credit card,CUS-1341,Marketplace
+ORD-10654,Desk lamp,Home & Living,2026-05-10,3,1699,750,0,Delivered,Wallet,CUS-1461,Social commerce
+ORD-10691,Polarized sunglasses,Accessories,2026-05-10,1,1599,670,0,Delivered,UPI,CUS-1243,Marketplace
+ORD-10751,Polarized sunglasses,Accessories,2026-05-10,1,1599,670,0,Delivered,UPI,CUS-1395,Marketplace
+ORD-10854,Leather card holder,Accessories,2026-05-10,3,849,280,0,Delivered,Cash on delivery,CUS-1311,Marketplace
+ORD-10667,Desk lamp,Home & Living,2026-05-11,1,1699,750,0,Delivered,UPI,CUS-1203,Marketplace
+ORD-10681,USB-C power bank,Electronics,2026-05-11,2,1499,720,0,Delivered,Wallet,CUS-1155,Online store
+ORD-10694,Daily skincare kit,Beauty,2026-05-11,1,1299,500,130,Delivered,Credit card,CUS-1244,Marketplace
+ORD-10711,Wireless earbuds,Electronics,2026-05-11,3,2499,1290,0,Delivered,Cash on delivery,CUS-1320,Marketplace
+ORD-10718,Hydrating serum,Beauty,2026-05-11,1,1099,420,110,Delivered,UPI,CUS-1042,Marketplace
+ORD-10733,Glass water bottle,Home & Living,2026-05-11,1,699,240,70,Delivered,Debit card,CUS-1310,Marketplace
+ORD-10745,Wireless earbuds,Electronics,2026-05-11,3,2499,1290,750,Delivered,Wallet,CUS-1206,Online store
+ORD-10766,Everyday backpack,Fashion,2026-05-11,2,1999,880,0,Delivered,Credit card,CUS-1305,Online store
+ORD-10838,Ceramic mug set,Home & Living,2026-05-11,1,799,340,0,Delivered,Credit card,CUS-1448,Marketplace
+ORD-10720,Cotton essentials tee,Fashion,2026-05-12,1,899,340,0,Delivered,UPI,CUS-1081,Marketplace
+ORD-10780,Bluetooth speaker,Electronics,2026-05-12,3,1899,900,0,Delivered,UPI,CUS-1047,Marketplace
+ORD-10783,Polarized sunglasses,Accessories,2026-05-12,3,1599,670,0,Delivered,Wallet,CUS-1472,Social commerce
+ORD-10792,Canvas tote,Accessories,2026-05-12,3,599,200,0,Delivered,Cash on delivery,CUS-1228,Online store
+ORD-10800,Wireless earbuds,Electronics,2026-05-12,1,2499,1290,0,Delivered,Wallet,CUS-1008,Online store
+ORD-10858,Canvas tote,Accessories,2026-05-12,2,599,200,0,Delivered,UPI,CUS-1399,Online store
+ORD-10677,Canvas tote,Accessories,2026-05-13,1,599,200,0,Delivered,Cash on delivery,CUS-1421,Online store
+ORD-10725,Wireless earbuds,Electronics,2026-05-13,3,2499,1290,750,Delivered,Cash on delivery,CUS-1065,Marketplace
+ORD-10728,Polarized sunglasses,Accessories,2026-05-13,2,1599,670,0,Delivered,Wallet,CUS-1059,Marketplace
+ORD-10732,Cotton essentials tee,Fashion,2026-05-13,2,899,340,0,Delivered,Cash on delivery,CUS-1194,Social commerce
+ORD-10742,Everyday backpack,Fashion,2026-05-13,1,1999,880,0,Delivered,Wallet,CUS-1176,Social commerce
+ORD-10748,Daily skincare kit,Beauty,2026-05-13,2,1299,500,0,Delivered,Debit card,CUS-1211,Marketplace
+ORD-10756,Desk lamp,Home & Living,2026-05-13,3,1699,750,0,Delivered,Credit card,CUS-1170,Social commerce
+ORD-10820,Wireless earbuds,Electronics,2026-05-13,3,2499,1290,0,Delivered,Debit card,CUS-1188,Marketplace
+ORD-10849,USB-C power bank,Electronics,2026-05-13,2,1499,720,0,Pending,Cash on delivery,CUS-1449,Online store
+ORD-10671,Leather card holder,Accessories,2026-05-14,2,849,280,0,Delivered,Credit card,CUS-1303,Online store
+ORD-10673,Everyday backpack,Fashion,2026-05-14,2,1999,880,400,Cancelled,Credit card,CUS-1033,Social commerce
+ORD-10685,Classic sneakers,Fashion,2026-05-14,1,2999,1550,0,Delivered,Cash on delivery,CUS-1200,Marketplace
+ORD-10771,Polarized sunglasses,Accessories,2026-05-14,3,1599,670,0,Delivered,UPI,CUS-1349,Online store
+ORD-10812,Everyday backpack,Fashion,2026-05-14,2,1999,880,400,Delivered,Debit card,CUS-1360,Marketplace
+ORD-10837,Desk lamp,Home & Living,2026-05-14,3,1699,750,510,Delivered,Credit card,CUS-1048,Online store
+ORD-10674,USB-C power bank,Electronics,2026-05-15,1,1499,720,150,Cancelled,Debit card,CUS-1227,Online store
+ORD-10706,Cotton essentials tee,Fashion,2026-05-15,1,899,340,90,Delivered,Cash on delivery,CUS-1412,Social commerce
+ORD-10735,Leather card holder,Accessories,2026-05-15,3,849,280,0,Delivered,Credit card,CUS-1113,Marketplace
+ORD-10746,Polarized sunglasses,Accessories,2026-05-15,2,1599,670,320,Delivered,Debit card,CUS-1455,Social commerce
+ORD-10754,Everyday backpack,Fashion,2026-05-15,1,1999,880,200,Delivered,Cash on delivery,CUS-1033,Online store
+ORD-10811,Glass water bottle,Home & Living,2026-05-15,2,699,240,0,Returned,UPI,CUS-1192,Online store
+ORD-10813,Polarized sunglasses,Accessories,2026-05-15,1,1599,670,160,Delivered,Credit card,CUS-1325,Social commerce
+ORD-10649,Leather card holder,Accessories,2026-05-16,3,849,280,0,Delivered,Cash on delivery,CUS-1422,Marketplace
+ORD-10651,Desk lamp,Home & Living,2026-05-16,1,1699,750,0,Delivered,Debit card,CUS-1297,Marketplace
+ORD-10659,Bluetooth speaker,Electronics,2026-05-16,1,1899,900,0,Returned,UPI,CUS-1289,Online store
+ORD-10724,Classic sneakers,Fashion,2026-05-16,1,2999,1550,300,Delivered,Cash on delivery,CUS-1217,Marketplace
+ORD-10790,Ceramic mug set,Home & Living,2026-05-16,2,799,340,0,Pending,Debit card,CUS-1184,Social commerce
+ORD-10833,Glass water bottle,Home & Living,2026-05-16,1,699,240,70,Returned,Credit card,CUS-1041,Social commerce
+ORD-10648,Glass water bottle,Home & Living,2026-05-17,1,699,240,0,Pending,Cash on delivery,CUS-1362,Marketplace
+ORD-10704,Cotton essentials tee,Fashion,2026-05-17,3,899,340,270,Delivered,Credit card,CUS-1057,Marketplace
+ORD-10739,Smartwatch,Electronics,2026-05-17,2,3999,2200,0,Delivered,Wallet,CUS-1307,Marketplace
+ORD-10753,Leather card holder,Accessories,2026-05-17,2,849,280,0,Pending,UPI,CUS-1077,Marketplace
+ORD-10778,Polarized sunglasses,Accessories,2026-05-17,3,1599,670,0,Delivered,Credit card,CUS-1178,Marketplace
+ORD-10814,Wireless earbuds,Electronics,2026-05-17,1,2499,1290,0,Delivered,Cash on delivery,CUS-1221,Marketplace
+ORD-10825,Travel grooming kit,Beauty,2026-05-17,3,1499,650,0,Delivered,Cash on delivery,CUS-1024,Marketplace
+ORD-10843,Canvas tote,Accessories,2026-05-17,1,599,200,0,Delivered,Cash on delivery,CUS-1298,Social commerce
+ORD-10658,Canvas tote,Accessories,2026-05-18,1,599,200,0,Delivered,Cash on delivery,CUS-1266,Marketplace
+ORD-10661,USB-C power bank,Electronics,2026-05-18,3,1499,720,450,Delivered,Cash on delivery,CUS-1366,Online store
+ORD-10668,Smartwatch,Electronics,2026-05-18,1,3999,2200,0,Delivered,UPI,CUS-1276,Online store
+ORD-10713,Ceramic mug set,Home & Living,2026-05-18,3,799,340,0,Returned,Cash on delivery,CUS-1161,Online store
+ORD-10747,Glass water bottle,Home & Living,2026-05-18,1,699,240,0,Delivered,Credit card,CUS-1155,Social commerce
+ORD-10769,Polarized sunglasses,Accessories,2026-05-18,2,1599,670,320,Delivered,UPI,CUS-1462,Social commerce
+ORD-10774,Canvas tote,Accessories,2026-05-18,3,599,200,0,Pending,Cash on delivery,CUS-1154,Social commerce
+ORD-10809,Cotton essentials tee,Fashion,2026-05-18,1,899,340,90,Delivered,Cash on delivery,CUS-1302,Marketplace
+ORD-10840,Polarized sunglasses,Accessories,2026-05-18,3,1599,670,0,Delivered,Debit card,CUS-1089,Social commerce
+ORD-10848,Glass water bottle,Home & Living,2026-05-18,2,699,240,0,Pending,Wallet,CUS-1086,Online store
+ORD-10655,Classic sneakers,Fashion,2026-05-19,1,2999,1550,0,Delivered,Cash on delivery,CUS-1031,Marketplace
+ORD-10675,Glass water bottle,Home & Living,2026-05-19,2,699,240,0,Delivered,Debit card,CUS-1119,Marketplace
+ORD-10705,Daily skincare kit,Beauty,2026-05-19,3,1299,500,0,Delivered,Debit card,CUS-1131,Social commerce
+ORD-10719,Smartwatch,Electronics,2026-05-19,2,3999,2200,0,Delivered,Wallet,CUS-1250,Marketplace
+ORD-10832,Everyday backpack,Fashion,2026-05-19,2,1999,880,400,Delivered,Debit card,CUS-1450,Online store
+ORD-10841,Travel grooming kit,Beauty,2026-05-19,2,1499,650,0,Delivered,Debit card,CUS-1104,Marketplace
+ORD-10846,Hydrating serum,Beauty,2026-05-19,1,1099,420,0,Delivered,Credit card,CUS-1165,Marketplace
+ORD-10852,Polarized sunglasses,Accessories,2026-05-19,1,1599,670,0,Delivered,UPI,CUS-1043,Marketplace
+ORD-10687,Everyday backpack,Fashion,2026-05-20,3,1999,880,0,Delivered,Debit card,CUS-1037,Marketplace
+ORD-10714,Bluetooth speaker,Electronics,2026-05-20,3,1899,900,0,Delivered,UPI,CUS-1350,Social commerce
+ORD-10727,Glass water bottle,Home & Living,2026-05-20,2,699,240,140,Delivered,Credit card,CUS-1377,Online store
+ORD-10752,Hydrating serum,Beauty,2026-05-20,2,1099,420,0,Delivered,UPI,CUS-1468,Online store
+ORD-10761,Bluetooth speaker,Electronics,2026-05-20,3,1899,900,0,Delivered,UPI,CUS-1066,Marketplace
+ORD-10764,Everyday backpack,Fashion,2026-05-20,1,1999,880,0,Delivered,Wallet,CUS-1073,Social commerce
+ORD-10785,Travel grooming kit,Beauty,2026-05-20,3,1499,650,0,Delivered,Wallet,CUS-1397,Marketplace
+ORD-10789,Everyday backpack,Fashion,2026-05-20,3,1999,880,600,Delivered,Credit card,CUS-1355,Online store
+ORD-10803,Glass water bottle,Home & Living,2026-05-20,1,699,240,0,Pending,Cash on delivery,CUS-1372,Social commerce
+ORD-10826,Desk lamp,Home & Living,2026-05-20,2,1699,750,0,Delivered,Credit card,CUS-1361,Online store
+ORD-10830,Cotton essentials tee,Fashion,2026-05-20,1,899,340,0,Delivered,UPI,CUS-1271,Social commerce
+ORD-10689,Hydrating serum,Beauty,2026-05-21,1,1099,420,110,Delivered,Credit card,CUS-1338,Marketplace
+ORD-10695,Polarized sunglasses,Accessories,2026-05-21,1,1599,670,0,Delivered,Credit card,CUS-1412,Online store
+ORD-10696,Travel grooming kit,Beauty,2026-05-21,2,1499,650,0,Delivered,Cash on delivery,CUS-1125,Social commerce
+ORD-10699,Ceramic mug set,Home & Living,2026-05-21,2,799,340,0,Delivered,Cash on delivery,CUS-1443,Online store
+ORD-10729,Desk lamp,Home & Living,2026-05-21,2,1699,750,0,Delivered,Wallet,CUS-1163,Marketplace
+ORD-10763,Hydrating serum,Beauty,2026-05-21,2,1099,420,0,Delivered,UPI,CUS-1180,Marketplace
+ORD-10786,Leather card holder,Accessories,2026-05-21,1,849,280,0,Delivered,Credit card,CUS-1427,Online store
+ORD-10788,Leather card holder,Accessories,2026-05-21,1,849,280,0,Delivered,Credit card,CUS-1472,Social commerce
+ORD-10799,Desk lamp,Home & Living,2026-05-21,3,1699,750,0,Delivered,Credit card,CUS-1009,Social commerce
+ORD-10868,USB-C power bank,Electronics,2026-05-21,3,1499,720,450,Delivered,Credit card,CUS-1406,Marketplace
+ORD-10653,Ceramic mug set,Home & Living,2026-05-22,3,799,340,240,Delivered,Debit card,CUS-1062,Online store
+ORD-10666,Cotton essentials tee,Fashion,2026-05-22,1,899,340,0,Delivered,UPI,CUS-1430,Marketplace
+ORD-10676,Glass water bottle,Home & Living,2026-05-22,2,699,240,0,Delivered,Debit card,CUS-1342,Social commerce
+ORD-10710,Canvas tote,Accessories,2026-05-22,3,599,200,0,Delivered,Debit card,CUS-1309,Social commerce
+ORD-10796,Daily skincare kit,Beauty,2026-05-22,1,1299,500,0,Delivered,Cash on delivery,CUS-1208,Online store
+ORD-10839,Bluetooth speaker,Electronics,2026-05-22,2,1899,900,0,Pending,Credit card,CUS-1260,Marketplace
+ORD-10866,Desk lamp,Home & Living,2026-05-22,1,1699,750,170,Delivered,Credit card,CUS-1461,Marketplace
+ORD-10663,Wireless earbuds,Electronics,2026-05-23,3,2499,1290,0,Delivered,Credit card,CUS-1165,Marketplace
+ORD-10717,Ceramic mug set,Home & Living,2026-05-23,1,799,340,0,Delivered,Debit card,CUS-1405,Online store
+ORD-10731,Ceramic mug set,Home & Living,2026-05-23,1,799,340,0,Cancelled,UPI,CUS-1167,Social commerce
+ORD-10738,USB-C power bank,Electronics,2026-05-23,2,1499,720,0,Delivered,Credit card,CUS-1022,Social commerce
+ORD-10777,Travel grooming kit,Beauty,2026-05-23,2,1499,650,300,Delivered,UPI,CUS-1354,Social commerce
+ORD-10782,USB-C power bank,Electronics,2026-05-23,2,1499,720,0,Delivered,Cash on delivery,CUS-1258,Online store
+ORD-10819,Daily skincare kit,Beauty,2026-05-23,1,1299,500,0,Delivered,Cash on delivery,CUS-1027,Social commerce
+ORD-10652,Desk lamp,Home & Living,2026-05-24,1,1699,750,0,Delivered,Debit card,CUS-1047,Social commerce
+ORD-10683,Smartwatch,Electronics,2026-05-24,3,3999,2200,1200,Delivered,Cash on delivery,CUS-1424,Marketplace
+ORD-10715,Daily skincare kit,Beauty,2026-05-24,2,1299,500,0,Delivered,Debit card,CUS-1454,Marketplace
+ORD-10722,Everyday backpack,Fashion,2026-05-24,3,1999,880,0,Delivered,Cash on delivery,CUS-1185,Marketplace
+ORD-10794,Daily skincare kit,Beauty,2026-05-24,3,1299,500,0,Pending,Credit card,CUS-1324,Online store
+ORD-10816,Desk lamp,Home & Living,2026-05-24,1,1699,750,0,Delivered,Cash on delivery,CUS-1293,Online store
+ORD-10865,Smartwatch,Electronics,2026-05-24,1,3999,2200,400,Delivered,UPI,CUS-1120,Social commerce
+ORD-10656,Travel grooming kit,Beauty,2026-05-25,3,1499,650,0,Delivered,UPI,CUS-1011,Marketplace
+ORD-10664,USB-C power bank,Electronics,2026-05-25,3,1499,720,450,Delivered,Credit card,CUS-1202,Online store
+ORD-10707,Wireless earbuds,Electronics,2026-05-25,2,2499,1290,500,Delivered,UPI,CUS-1045,Social commerce
+ORD-10784,Polarized sunglasses,Accessories,2026-05-25,3,1599,670,0,Delivered,Credit card,CUS-1346,Online store
+ORD-10787,Classic sneakers,Fashion,2026-05-25,2,2999,1550,0,Delivered,Credit card,CUS-1027,Online store
+ORD-10793,Cotton essentials tee,Fashion,2026-05-25,2,899,340,0,Returned,Cash on delivery,CUS-1342,Marketplace
+ORD-10804,Everyday backpack,Fashion,2026-05-25,1,1999,880,0,Delivered,Debit card,CUS-1388,Online store
+ORD-10808,Polarized sunglasses,Accessories,2026-05-25,2,1599,670,0,Pending,Credit card,CUS-1336,Social commerce
+ORD-10827,Classic sneakers,Fashion,2026-05-25,2,2999,1550,0,Delivered,Credit card,CUS-1083,Social commerce
+ORD-10701,Everyday backpack,Fashion,2026-05-26,1,1999,880,0,Delivered,UPI,CUS-1162,Online store
+ORD-10750,Glass water bottle,Home & Living,2026-05-26,3,699,240,210,Delivered,UPI,CUS-1442,Social commerce
+ORD-10770,Canvas tote,Accessories,2026-05-26,1,599,200,0,Delivered,Credit card,CUS-1342,Social commerce
+ORD-10845,Travel grooming kit,Beauty,2026-05-26,1,1499,650,0,Delivered,Cash on delivery,CUS-1146,Marketplace
+ORD-10859,Hydrating serum,Beauty,2026-05-26,3,1099,420,0,Returned,Cash on delivery,CUS-1439,Social commerce
+ORD-10697,Hydrating serum,Beauty,2026-05-27,1,1099,420,0,Delivered,Wallet,CUS-1337,Social commerce
+ORD-10726,Cotton essentials tee,Fashion,2026-05-27,2,899,340,0,Delivered,Credit card,CUS-1105,Social commerce
+ORD-10758,Desk lamp,Home & Living,2026-05-27,1,1699,750,0,Delivered,Credit card,CUS-1272,Social commerce
+ORD-10772,Travel grooming kit,Beauty,2026-05-27,3,1499,650,0,Delivered,UPI,CUS-1107,Social commerce
+ORD-10823,Desk lamp,Home & Living,2026-05-27,2,1699,750,0,Delivered,Credit card,CUS-1423,Marketplace
+ORD-10847,Ceramic mug set,Home & Living,2026-05-27,3,799,340,240,Delivered,Cash on delivery,CUS-1273,Online store
+ORD-10857,Cotton essentials tee,Fashion,2026-05-27,2,899,340,0,Delivered,Credit card,CUS-1011,Marketplace
+ORD-10863,Cotton essentials tee,Fashion,2026-05-27,3,899,340,270,Delivered,UPI,CUS-1257,Marketplace
+ORD-10682,USB-C power bank,Electronics,2026-05-28,3,1499,720,450,Delivered,Wallet,CUS-1285,Online store
+ORD-10737,USB-C power bank,Electronics,2026-05-28,2,1499,720,300,Delivered,Cash on delivery,CUS-1392,Social commerce
+ORD-10743,Canvas tote,Accessories,2026-05-28,3,599,200,0,Delivered,Cash on delivery,CUS-1014,Online store
+ORD-10767,Leather card holder,Accessories,2026-05-28,3,849,280,0,Delivered,Wallet,CUS-1171,Online store
+ORD-10779,Cotton essentials tee,Fashion,2026-05-28,2,899,340,180,Delivered,UPI,CUS-1355,Marketplace
+ORD-10824,Glass water bottle,Home & Living,2026-05-28,2,699,240,0,Delivered,UPI,CUS-1147,Marketplace
+ORD-10842,Ceramic mug set,Home & Living,2026-05-28,3,799,340,240,Cancelled,Wallet,CUS-1194,Social commerce
+ORD-10860,Leather card holder,Accessories,2026-05-28,1,849,280,85,Delivered,Wallet,CUS-1276,Marketplace
+ORD-10864,Polarized sunglasses,Accessories,2026-05-28,3,1599,670,0,Delivered,Credit card,CUS-1370,Social commerce
+ORD-10647,Glass water bottle,Home & Living,2026-05-29,1,699,240,70,Pending,Debit card,CUS-1257,Online store
+ORD-10680,Daily skincare kit,Beauty,2026-05-29,2,1299,500,260,Pending,Debit card,CUS-1429,Social commerce
+ORD-10690,Daily skincare kit,Beauty,2026-05-29,3,1299,500,0,Delivered,Cash on delivery,CUS-1031,Marketplace
+ORD-10709,Everyday backpack,Fashion,2026-05-29,2,1999,880,0,Delivered,Cash on delivery,CUS-1464,Marketplace
+ORD-10765,Wireless earbuds,Electronics,2026-05-29,3,2499,1290,0,Delivered,Cash on delivery,CUS-1064,Social commerce
+ORD-10805,Travel grooming kit,Beauty,2026-05-29,1,1499,650,0,Delivered,UPI,CUS-1358,Social commerce
+ORD-10807,Everyday backpack,Fashion,2026-05-29,3,1999,880,0,Delivered,Credit card,CUS-1235,Marketplace
+ORD-10844,Daily skincare kit,Beauty,2026-05-29,2,1299,500,260,Delivered,Debit card,CUS-1464,Marketplace
+ORD-10692,Classic sneakers,Fashion,2026-05-30,2,2999,1550,0,Delivered,UPI,CUS-1096,Marketplace
+ORD-10698,Bluetooth speaker,Electronics,2026-05-30,3,1899,900,0,Pending,Debit card,CUS-1195,Marketplace
+ORD-10734,Wireless earbuds,Electronics,2026-05-30,1,2499,1290,250,Delivered,UPI,CUS-1176,Online store
+ORD-10744,Leather card holder,Accessories,2026-05-30,1,849,280,0,Delivered,Cash on delivery,CUS-1381,Online store
+ORD-10749,Desk lamp,Home & Living,2026-05-30,3,1699,750,0,Delivered,Debit card,CUS-1412,Marketplace
+ORD-10759,Travel grooming kit,Beauty,2026-05-30,2,1499,650,0,Delivered,Wallet,CUS-1011,Marketplace
+ORD-10760,Ceramic mug set,Home & Living,2026-05-30,2,799,340,0,Delivered,Credit card,CUS-1427,Online store
+ORD-10773,USB-C power bank,Electronics,2026-05-30,3,1499,720,450,Delivered,UPI,CUS-1080,Marketplace
+ORD-10810,Glass water bottle,Home & Living,2026-05-30,3,699,240,0,Delivered,Debit card,CUS-1012,Marketplace
+ORD-10834,Travel grooming kit,Beauty,2026-05-30,1,1499,650,0,Delivered,Credit card,CUS-1152,Online store
+ORD-10672,Cotton essentials tee,Fashion,2026-05-31,1,899,340,0,Delivered,Cash on delivery,CUS-1155,Online store
+ORD-10828,Smartwatch,Electronics,2026-05-31,3,3999,2200,0,Delivered,Credit card,CUS-1122,Social commerce
+ORD-10850,Smartwatch,Electronics,2026-05-31,3,3999,2200,0,Delivered,UPI,CUS-1039,Marketplace
+ORD-10862,Glass water bottle,Home & Living,2026-05-31,1,699,240,70,Delivered,UPI,CUS-1087,Online store
+ORD-10878,Leather card holder,Accessories,2026-06-01,3,849,280,0,Delivered,Debit card,CUS-1169,Marketplace
+ORD-10888,Classic sneakers,Fashion,2026-06-01,2,2999,1550,600,Cancelled,Cash on delivery,CUS-1114,Social commerce
+ORD-10964,Leather card holder,Accessories,2026-06-01,1,849,280,0,Returned,UPI,CUS-1020,Online store
+ORD-10970,Hydrating serum,Beauty,2026-06-01,2,1099,420,0,Delivered,UPI,CUS-1011,Social commerce
+ORD-10974,Canvas tote,Accessories,2026-06-01,1,599,200,60,Delivered,Credit card,CUS-1411,Social commerce
+ORD-10988,Ceramic mug set,Home & Living,2026-06-01,3,799,340,0,Pending,Cash on delivery,CUS-1065,Social commerce
+ORD-11030,Hydrating serum,Beauty,2026-06-01,3,1099,420,0,Delivered,Cash on delivery,CUS-1169,Online store
+ORD-11052,Leather card holder,Accessories,2026-06-01,3,849,280,0,Delivered,Cash on delivery,CUS-1157,Online store
+ORD-11101,Wireless earbuds,Electronics,2026-06-01,2,2499,1290,500,Delivered,Credit card,CUS-1299,Marketplace
+ORD-10882,Wireless earbuds,Electronics,2026-06-02,2,2499,1290,0,Delivered,Wallet,CUS-1385,Social commerce
+ORD-10896,Wireless earbuds,Electronics,2026-06-02,1,2499,1290,0,Delivered,Credit card,CUS-1066,Marketplace
+ORD-10921,Classic sneakers,Fashion,2026-06-02,1,2999,1550,0,Delivered,Debit card,CUS-1059,Social commerce
+ORD-10958,Ceramic mug set,Home & Living,2026-06-02,2,799,340,0,Cancelled,Wallet,CUS-1213,Online store
+ORD-11015,Classic sneakers,Fashion,2026-06-02,2,2999,1550,0,Delivered,Cash on delivery,CUS-1272,Marketplace
+ORD-11048,Canvas tote,Accessories,2026-06-02,3,599,200,0,Delivered,Cash on delivery,CUS-1343,Marketplace
+ORD-11070,Canvas tote,Accessories,2026-06-02,2,599,200,0,Delivered,Credit card,CUS-1294,Online store
+ORD-11105,Leather card holder,Accessories,2026-06-02,3,849,280,0,Delivered,UPI,CUS-1233,Social commerce
+ORD-11121,Cotton essentials tee,Fashion,2026-06-02,1,899,340,0,Delivered,UPI,CUS-1395,Online store
+ORD-10919,Glass water bottle,Home & Living,2026-06-03,1,699,240,70,Delivered,Cash on delivery,CUS-1279,Social commerce
+ORD-10952,Canvas tote,Accessories,2026-06-03,3,599,200,0,Delivered,UPI,CUS-1323,Online store
+ORD-10979,Ceramic mug set,Home & Living,2026-06-03,1,799,340,0,Delivered,Wallet,CUS-1354,Online store
+ORD-10987,Daily skincare kit,Beauty,2026-06-03,3,1299,500,0,Delivered,Wallet,CUS-1032,Online store
+ORD-11025,Daily skincare kit,Beauty,2026-06-03,3,1299,500,0,Pending,Debit card,CUS-1229,Social commerce
+ORD-11053,Daily skincare kit,Beauty,2026-06-03,1,1299,500,0,Returned,Debit card,CUS-1169,Social commerce
+ORD-11082,Travel grooming kit,Beauty,2026-06-03,3,1499,650,0,Delivered,Credit card,CUS-1172,Online store
+ORD-11100,Cotton essentials tee,Fashion,2026-06-03,2,899,340,180,Pending,Credit card,CUS-1373,Online store
+ORD-11125,Smartwatch,Electronics,2026-06-03,2,3999,2200,0,Delivered,Credit card,CUS-1435,Social commerce
+ORD-11138,Hydrating serum,Beauty,2026-06-03,2,1099,420,0,Delivered,Wallet,CUS-1362,Marketplace
+ORD-11142,Smartwatch,Electronics,2026-06-03,2,3999,2200,800,Delivered,Debit card,CUS-1371,Social commerce
+ORD-11146,Ceramic mug set,Home & Living,2026-06-03,1,799,340,0,Delivered,Credit card,CUS-1147,Online store
+ORD-10886,Ceramic mug set,Home & Living,2026-06-04,3,799,340,0,Delivered,Credit card,CUS-1013,Social commerce
+ORD-10893,Leather card holder,Accessories,2026-06-04,3,849,280,0,Returned,Cash on delivery,CUS-1090,Online store
+ORD-10923,Leather card holder,Accessories,2026-06-04,3,849,280,255,Delivered,Credit card,CUS-1246,Social commerce
+ORD-10938,Travel grooming kit,Beauty,2026-06-04,3,1499,650,450,Delivered,Wallet,CUS-1223,Marketplace
+ORD-10963,Classic sneakers,Fashion,2026-06-04,2,2999,1550,0,Delivered,Wallet,CUS-1246,Social commerce
+ORD-11029,Bluetooth speaker,Electronics,2026-06-04,1,1899,900,190,Delivered,UPI,CUS-1362,Social commerce
+ORD-11044,Polarized sunglasses,Accessories,2026-06-04,2,1599,670,0,Delivered,Wallet,CUS-1407,Marketplace
+ORD-11075,Bluetooth speaker,Electronics,2026-06-04,3,1899,900,0,Delivered,Credit card,CUS-1389,Marketplace
+ORD-11104,Cotton essentials tee,Fashion,2026-06-04,3,899,340,0,Delivered,Cash on delivery,CUS-1442,Social commerce
+ORD-11135,Smartwatch,Electronics,2026-06-04,1,3999,2200,0,Delivered,Cash on delivery,CUS-1440,Marketplace
+ORD-11139,Glass water bottle,Home & Living,2026-06-04,2,699,240,0,Delivered,Debit card,CUS-1051,Marketplace
+ORD-10873,USB-C power bank,Electronics,2026-06-05,2,1499,720,0,Delivered,Wallet,CUS-1386,Social commerce
+ORD-10946,Wireless earbuds,Electronics,2026-06-05,3,2499,1290,0,Delivered,Wallet,CUS-1122,Online store
+ORD-10983,Wireless earbuds,Electronics,2026-06-05,3,2499,1290,0,Delivered,Debit card,CUS-1382,Social commerce
+ORD-10993,Hydrating serum,Beauty,2026-06-05,1,1099,420,0,Delivered,UPI,CUS-1445,Marketplace
+ORD-11017,USB-C power bank,Electronics,2026-06-05,2,1499,720,300,Cancelled,UPI,CUS-1099,Marketplace
+ORD-11071,USB-C power bank,Electronics,2026-06-05,2,1499,720,0,Cancelled,Wallet,CUS-1151,Marketplace
+ORD-11076,Wireless earbuds,Electronics,2026-06-05,3,2499,1290,750,Delivered,Wallet,CUS-1318,Online store
+ORD-11089,Hydrating serum,Beauty,2026-06-05,3,1099,420,0,Delivered,Cash on delivery,CUS-1225,Marketplace
+ORD-11090,Travel grooming kit,Beauty,2026-06-05,3,1499,650,450,Delivered,Credit card,CUS-1302,Marketplace
+ORD-10870,Smartwatch,Electronics,2026-06-06,3,3999,2200,0,Delivered,Debit card,CUS-1182,Online store
+ORD-10889,Bluetooth speaker,Electronics,2026-06-06,1,1899,900,0,Delivered,Credit card,CUS-1474,Marketplace
+ORD-10940,Wireless earbuds,Electronics,2026-06-06,1,2499,1290,0,Delivered,Credit card,CUS-1163,Social commerce
+ORD-10956,Everyday backpack,Fashion,2026-06-06,2,1999,880,0,Delivered,UPI,CUS-1193,Online store
+ORD-10978,Desk lamp,Home & Living,2026-06-06,3,1699,750,0,Delivered,Cash on delivery,CUS-1268,Online store
+ORD-11004,Daily skincare kit,Beauty,2026-06-06,3,1299,500,0,Delivered,Debit card,CUS-1064,Marketplace
+ORD-11012,Hydrating serum,Beauty,2026-06-06,2,1099,420,0,Delivered,Credit card,CUS-1363,Marketplace
+ORD-11038,Canvas tote,Accessories,2026-06-06,2,599,200,120,Delivered,Wallet,CUS-1200,Social commerce
+ORD-11041,Cotton essentials tee,Fashion,2026-06-06,3,899,340,0,Delivered,Wallet,CUS-1227,Marketplace
+ORD-11050,Bluetooth speaker,Electronics,2026-06-06,2,1899,900,0,Delivered,UPI,CUS-1056,Marketplace
+ORD-11126,Cotton essentials tee,Fashion,2026-06-06,1,899,340,0,Delivered,Wallet,CUS-1022,Marketplace
+ORD-11130,Classic sneakers,Fashion,2026-06-06,2,2999,1550,0,Delivered,UPI,CUS-1337,Marketplace
+ORD-11145,USB-C power bank,Electronics,2026-06-06,2,1499,720,0,Delivered,Debit card,CUS-1112,Marketplace
+ORD-10874,Wireless earbuds,Electronics,2026-06-07,3,2499,1290,0,Delivered,Debit card,CUS-1473,Social commerce
+ORD-10961,Wireless earbuds,Electronics,2026-06-07,3,2499,1290,0,Delivered,Debit card,CUS-1384,Marketplace
+ORD-10972,Cotton essentials tee,Fashion,2026-06-07,3,899,340,0,Cancelled,Wallet,CUS-1469,Online store
+ORD-11064,Cotton essentials tee,Fashion,2026-06-07,3,899,340,0,Delivered,UPI,CUS-1147,Marketplace
+ORD-11092,Leather card holder,Accessories,2026-06-07,1,849,280,0,Delivered,Debit card,CUS-1016,Online store
+ORD-11114,Cotton essentials tee,Fashion,2026-06-07,3,899,340,0,Delivered,Credit card,CUS-1311,Social commerce
+ORD-11123,Classic sneakers,Fashion,2026-06-07,2,2999,1550,0,Delivered,Wallet,CUS-1150,Marketplace
+ORD-10885,Desk lamp,Home & Living,2026-06-08,1,1699,750,170,Delivered,Credit card,CUS-1471,Online store
+ORD-10934,Everyday backpack,Fashion,2026-06-08,3,1999,880,0,Delivered,Debit card,CUS-1232,Marketplace
+ORD-10943,Leather card holder,Accessories,2026-06-08,1,849,280,0,Delivered,Credit card,CUS-1038,Marketplace
+ORD-10947,Desk lamp,Home & Living,2026-06-08,2,1699,750,0,Delivered,UPI,CUS-1214,Online store
+ORD-10953,Ceramic mug set,Home & Living,2026-06-08,3,799,340,0,Pending,Credit card,CUS-1247,Marketplace
+ORD-10990,Desk lamp,Home & Living,2026-06-08,2,1699,750,0,Delivered,Wallet,CUS-1110,Online store
+ORD-10991,USB-C power bank,Electronics,2026-06-08,1,1499,720,0,Delivered,UPI,CUS-1186,Online store
+ORD-11057,Wireless earbuds,Electronics,2026-06-08,2,2499,1290,0,Pending,Credit card,CUS-1274,Marketplace
+ORD-11097,Everyday backpack,Fashion,2026-06-08,3,1999,880,600,Delivered,Credit card,CUS-1382,Social commerce
+ORD-11144,Daily skincare kit,Beauty,2026-06-08,3,1299,500,0,Delivered,Credit card,CUS-1380,Social commerce
+ORD-10881,Classic sneakers,Fashion,2026-06-09,2,2999,1550,600,Delivered,Credit card,CUS-1007,Online store
+ORD-10900,Daily skincare kit,Beauty,2026-06-09,2,1299,500,0,Pending,Debit card,CUS-1224,Online store
+ORD-10909,Travel grooming kit,Beauty,2026-06-09,2,1499,650,300,Delivered,Credit card,CUS-1460,Social commerce
+ORD-10926,Desk lamp,Home & Living,2026-06-09,1,1699,750,0,Returned,Credit card,CUS-1400,Marketplace
+ORD-10965,Cotton essentials tee,Fashion,2026-06-09,1,899,340,90,Cancelled,Cash on delivery,CUS-1404,Social commerce
+ORD-11021,Glass water bottle,Home & Living,2026-06-09,1,699,240,0,Delivered,Credit card,CUS-1296,Online store
+ORD-11091,Desk lamp,Home & Living,2026-06-09,2,1699,750,0,Pending,Wallet,CUS-1196,Marketplace
+ORD-11120,Ceramic mug set,Home & Living,2026-06-09,3,799,340,0,Delivered,Debit card,CUS-1315,Marketplace
+ORD-10871,Travel grooming kit,Beauty,2026-06-10,2,1499,650,0,Delivered,Credit card,CUS-1443,Online store
+ORD-10898,Cotton essentials tee,Fashion,2026-06-10,2,899,340,0,Cancelled,Debit card,CUS-1061,Social commerce
+ORD-10924,Travel grooming kit,Beauty,2026-06-10,3,1499,650,0,Delivered,Wallet,CUS-1464,Online store
+ORD-10950,Daily skincare kit,Beauty,2026-06-10,3,1299,500,390,Delivered,Wallet,CUS-1024,Online store
+ORD-10951,Polarized sunglasses,Accessories,2026-06-10,1,1599,670,0,Delivered,Cash on delivery,CUS-1018,Marketplace
+ORD-10975,Hydrating serum,Beauty,2026-06-10,2,1099,420,0,Delivered,Cash on delivery,CUS-1329,Marketplace
+ORD-11005,USB-C power bank,Electronics,2026-06-10,3,1499,720,0,Delivered,UPI,CUS-1456,Social commerce
+ORD-11007,Classic sneakers,Fashion,2026-06-10,3,2999,1550,0,Returned,UPI,CUS-1246,Online store
+ORD-11016,Bluetooth speaker,Electronics,2026-06-10,2,1899,900,0,Delivered,Cash on delivery,CUS-1189,Online store
+ORD-10869,Smartwatch,Electronics,2026-06-11,1,3999,2200,400,Delivered,Debit card,CUS-1202,Social commerce
+ORD-10957,Hydrating serum,Beauty,2026-06-11,2,1099,420,0,Delivered,Debit card,CUS-1198,Social commerce
+ORD-10996,Ceramic mug set,Home & Living,2026-06-11,3,799,340,0,Returned,Credit card,CUS-1369,Online store
+ORD-11019,Glass water bottle,Home & Living,2026-06-11,1,699,240,70,Delivered,UPI,CUS-1209,Online store
+ORD-11039,Daily skincare kit,Beauty,2026-06-11,2,1299,500,260,Delivered,Credit card,CUS-1069,Social commerce
+ORD-11086,Classic sneakers,Fashion,2026-06-11,1,2999,1550,0,Delivered,Credit card,CUS-1178,Social commerce
+ORD-11096,Bluetooth speaker,Electronics,2026-06-11,3,1899,900,0,Delivered,Credit card,CUS-1089,Social commerce
+ORD-10891,Canvas tote,Accessories,2026-06-12,1,599,200,60,Delivered,UPI,CUS-1070,Marketplace
+ORD-10906,Everyday backpack,Fashion,2026-06-12,1,1999,880,0,Delivered,Cash on delivery,CUS-1190,Social commerce
+ORD-10920,Cotton essentials tee,Fashion,2026-06-12,1,899,340,90,Delivered,Wallet,CUS-1445,Social commerce
+ORD-10936,Ceramic mug set,Home & Living,2026-06-12,3,799,340,240,Delivered,Credit card,CUS-1182,Marketplace
+ORD-10948,Smartwatch,Electronics,2026-06-12,3,3999,2200,0,Delivered,Debit card,CUS-1001,Social commerce
+ORD-11042,Bluetooth speaker,Electronics,2026-06-12,3,1899,900,570,Delivered,Credit card,CUS-1117,Marketplace
+ORD-11060,Glass water bottle,Home & Living,2026-06-12,1,699,240,0,Delivered,UPI,CUS-1059,Online store
+ORD-11062,Canvas tote,Accessories,2026-06-12,2,599,200,0,Delivered,Credit card,CUS-1423,Online store
+ORD-11068,Ceramic mug set,Home & Living,2026-06-12,1,799,340,0,Delivered,Credit card,CUS-1228,Marketplace
+ORD-11111,Desk lamp,Home & Living,2026-06-12,3,1699,750,0,Delivered,Credit card,CUS-1003,Marketplace
+ORD-10932,Bluetooth speaker,Electronics,2026-06-13,1,1899,900,190,Delivered,UPI,CUS-1140,Marketplace
+ORD-10959,Wireless earbuds,Electronics,2026-06-13,3,2499,1290,0,Delivered,Debit card,CUS-1373,Marketplace
+ORD-10960,Hydrating serum,Beauty,2026-06-13,1,1099,420,0,Delivered,Wallet,CUS-1020,Online store
+ORD-11022,Polarized sunglasses,Accessories,2026-06-13,1,1599,670,160,Delivered,Cash on delivery,CUS-1016,Social commerce
+ORD-11059,Ceramic mug set,Home & Living,2026-06-13,2,799,340,0,Delivered,UPI,CUS-1450,Marketplace
+ORD-11073,Bluetooth speaker,Electronics,2026-06-13,2,1899,900,0,Delivered,UPI,CUS-1085,Marketplace
+ORD-11106,Desk lamp,Home & Living,2026-06-13,2,1699,750,0,Delivered,UPI,CUS-1380,Social commerce
+ORD-11108,Everyday backpack,Fashion,2026-06-13,2,1999,880,0,Delivered,UPI,CUS-1110,Marketplace
+ORD-11112,Ceramic mug set,Home & Living,2026-06-13,1,799,340,0,Delivered,Cash on delivery,CUS-1261,Social commerce
+ORD-11113,Desk lamp,Home & Living,2026-06-13,1,1699,750,170,Delivered,UPI,CUS-1103,Online store
+ORD-11124,Hydrating serum,Beauty,2026-06-13,1,1099,420,110,Delivered,Credit card,CUS-1092,Social commerce
+ORD-11132,USB-C power bank,Electronics,2026-06-13,2,1499,720,0,Cancelled,Wallet,CUS-1131,Online store
+ORD-11143,Desk lamp,Home & Living,2026-06-13,1,1699,750,170,Delivered,Debit card,CUS-1034,Social commerce
+ORD-10897,Wireless earbuds,Electronics,2026-06-14,3,2499,1290,0,Delivered,Credit card,CUS-1024,Marketplace
+ORD-10901,Ceramic mug set,Home & Living,2026-06-14,3,799,340,0,Delivered,Credit card,CUS-1128,Online store
+ORD-10973,Cotton essentials tee,Fashion,2026-06-14,1,899,340,0,Delivered,UPI,CUS-1352,Marketplace
+ORD-11024,Bluetooth speaker,Electronics,2026-06-14,2,1899,900,380,Delivered,Credit card,CUS-1089,Online store
+ORD-11049,Glass water bottle,Home & Living,2026-06-14,3,699,240,0,Delivered,Credit card,CUS-1259,Online store
+ORD-11122,Wireless earbuds,Electronics,2026-06-14,2,2499,1290,0,Delivered,Cash on delivery,CUS-1304,Social commerce
+ORD-10929,Classic sneakers,Fashion,2026-06-15,1,2999,1550,300,Delivered,Debit card,CUS-1002,Social commerce
+ORD-10931,Desk lamp,Home & Living,2026-06-15,3,1699,750,0,Delivered,Wallet,CUS-1085,Online store
+ORD-10944,Leather card holder,Accessories,2026-06-15,1,849,280,0,Delivered,Cash on delivery,CUS-1232,Online store
+ORD-10955,Classic sneakers,Fashion,2026-06-15,1,2999,1550,0,Delivered,Credit card,CUS-1258,Social commerce
+ORD-10977,Travel grooming kit,Beauty,2026-06-15,1,1499,650,0,Delivered,Debit card,CUS-1424,Social commerce
+ORD-11008,Leather card holder,Accessories,2026-06-15,3,849,280,0,Returned,UPI,CUS-1215,Social commerce
+ORD-11072,Desk lamp,Home & Living,2026-06-15,3,1699,750,0,Cancelled,Cash on delivery,CUS-1272,Marketplace
+ORD-11087,USB-C power bank,Electronics,2026-06-15,2,1499,720,300,Delivered,Cash on delivery,CUS-1077,Social commerce
+ORD-11107,Desk lamp,Home & Living,2026-06-15,2,1699,750,0,Delivered,Wallet,CUS-1344,Marketplace
+ORD-11110,Canvas tote,Accessories,2026-06-15,3,599,200,0,Delivered,Debit card,CUS-1412,Social commerce
+ORD-11128,Wireless earbuds,Electronics,2026-06-15,2,2499,1290,0,Delivered,Credit card,CUS-1040,Social commerce
+ORD-11133,Hydrating serum,Beauty,2026-06-15,2,1099,420,0,Delivered,Debit card,CUS-1326,Marketplace
+ORD-10912,Cotton essentials tee,Fashion,2026-06-16,3,899,340,0,Pending,Credit card,CUS-1365,Marketplace
+ORD-10984,Classic sneakers,Fashion,2026-06-16,2,2999,1550,600,Delivered,Cash on delivery,CUS-1363,Social commerce
+ORD-11003,Travel grooming kit,Beauty,2026-06-16,1,1499,650,0,Delivered,UPI,CUS-1451,Marketplace
+ORD-11018,Canvas tote,Accessories,2026-06-16,3,599,200,0,Returned,Wallet,CUS-1044,Marketplace
+ORD-11061,Classic sneakers,Fashion,2026-06-16,2,2999,1550,0,Delivered,Credit card,CUS-1309,Social commerce
+ORD-11109,Travel grooming kit,Beauty,2026-06-16,1,1499,650,0,Delivered,Cash on delivery,CUS-1135,Social commerce
+ORD-11129,Daily skincare kit,Beauty,2026-06-16,1,1299,500,0,Delivered,Debit card,CUS-1059,Social commerce
+ORD-10899,Bluetooth speaker,Electronics,2026-06-17,1,1899,900,0,Delivered,Cash on delivery,CUS-1452,Marketplace
+ORD-10937,Travel grooming kit,Beauty,2026-06-17,3,1499,650,0,Delivered,Cash on delivery,CUS-1252,Marketplace
+ORD-10968,Travel grooming kit,Beauty,2026-06-17,3,1499,650,0,Pending,Debit card,CUS-1046,Online store
+ORD-10969,Canvas tote,Accessories,2026-06-17,2,599,200,0,Delivered,Cash on delivery,CUS-1425,Marketplace
+ORD-10985,Canvas tote,Accessories,2026-06-17,2,599,200,0,Delivered,Wallet,CUS-1360,Online store
+ORD-10986,Wireless earbuds,Electronics,2026-06-17,3,2499,1290,0,Cancelled,Debit card,CUS-1438,Online store
+ORD-11001,Desk lamp,Home & Living,2026-06-17,2,1699,750,0,Delivered,Cash on delivery,CUS-1144,Social commerce
+ORD-11032,Glass water bottle,Home & Living,2026-06-17,1,699,240,0,Delivered,Wallet,CUS-1114,Marketplace
+ORD-11074,Classic sneakers,Fashion,2026-06-17,1,2999,1550,0,Delivered,Cash on delivery,CUS-1083,Online store
+ORD-10877,Hydrating serum,Beauty,2026-06-18,3,1099,420,0,Delivered,Credit card,CUS-1001,Online store
+ORD-10884,Smartwatch,Electronics,2026-06-18,1,3999,2200,0,Delivered,Cash on delivery,CUS-1114,Social commerce
+ORD-10910,Classic sneakers,Fashion,2026-06-18,2,2999,1550,0,Delivered,UPI,CUS-1134,Marketplace
+ORD-10922,Canvas tote,Accessories,2026-06-18,3,599,200,0,Cancelled,Credit card,CUS-1243,Online store
+ORD-10933,Ceramic mug set,Home & Living,2026-06-18,1,799,340,80,Delivered,Debit card,CUS-1049,Online store
+ORD-10939,Bluetooth speaker,Electronics,2026-06-18,2,1899,900,380,Delivered,Credit card,CUS-1405,Marketplace
+ORD-10982,Glass water bottle,Home & Living,2026-06-18,2,699,240,0,Cancelled,UPI,CUS-1161,Marketplace
+ORD-10999,Desk lamp,Home & Living,2026-06-18,1,1699,750,0,Pending,Credit card,CUS-1178,Marketplace
+ORD-11014,Bluetooth speaker,Electronics,2026-06-18,1,1899,900,0,Delivered,Cash on delivery,CUS-1106,Online store
+ORD-11031,Travel grooming kit,Beauty,2026-06-18,3,1499,650,0,Delivered,UPI,CUS-1378,Social commerce
+ORD-11037,Polarized sunglasses,Accessories,2026-06-18,1,1599,670,0,Delivered,Cash on delivery,CUS-1113,Online store
+ORD-11067,Leather card holder,Accessories,2026-06-18,3,849,280,0,Delivered,Wallet,CUS-1053,Marketplace
+ORD-11077,Desk lamp,Home & Living,2026-06-18,3,1699,750,510,Delivered,Cash on delivery,CUS-1141,Social commerce
+ORD-11079,Hydrating serum,Beauty,2026-06-18,2,1099,420,0,Returned,Wallet,CUS-1152,Online store
+ORD-11117,Leather card holder,Accessories,2026-06-18,1,849,280,85,Delivered,Debit card,CUS-1123,Online store
+ORD-10876,Cotton essentials tee,Fashion,2026-06-19,3,899,340,0,Delivered,Credit card,CUS-1426,Online store
+ORD-10994,Cotton essentials tee,Fashion,2026-06-19,2,899,340,0,Delivered,Cash on delivery,CUS-1433,Marketplace
+ORD-11010,Wireless earbuds,Electronics,2026-06-19,1,2499,1290,0,Delivered,Credit card,CUS-1415,Social commerce
+ORD-11013,Leather card holder,Accessories,2026-06-19,1,849,280,0,Delivered,Debit card,CUS-1047,Marketplace
+ORD-11034,Wireless earbuds,Electronics,2026-06-19,3,2499,1290,750,Delivered,Credit card,CUS-1173,Marketplace
+ORD-11036,Ceramic mug set,Home & Living,2026-06-19,1,799,340,0,Delivered,Credit card,CUS-1400,Online store
+ORD-11045,Travel grooming kit,Beauty,2026-06-19,3,1499,650,450,Returned,Credit card,CUS-1355,Social commerce
+ORD-11094,Bluetooth speaker,Electronics,2026-06-19,2,1899,900,380,Delivered,Debit card,CUS-1429,Marketplace
+ORD-11099,Everyday backpack,Fashion,2026-06-19,2,1999,880,0,Cancelled,Cash on delivery,CUS-1355,Social commerce
+ORD-11131,Classic sneakers,Fashion,2026-06-19,3,2999,1550,0,Delivered,Credit card,CUS-1261,Marketplace
+ORD-10916,Cotton essentials tee,Fashion,2026-06-20,1,899,340,0,Delivered,UPI,CUS-1295,Marketplace
+ORD-10927,Desk lamp,Home & Living,2026-06-20,3,1699,750,0,Delivered,Debit card,CUS-1158,Social commerce
+ORD-10945,Hydrating serum,Beauty,2026-06-20,1,1099,420,0,Delivered,Debit card,CUS-1023,Marketplace
+ORD-11020,Bluetooth speaker,Electronics,2026-06-20,1,1899,900,0,Returned,Debit card,CUS-1325,Social commerce
+ORD-11040,Ceramic mug set,Home & Living,2026-06-20,3,799,340,240,Delivered,Credit card,CUS-1005,Online store
+ORD-11081,Ceramic mug set,Home & Living,2026-06-20,2,799,340,0,Delivered,Wallet,CUS-1353,Online store
+ORD-11140,Bluetooth speaker,Electronics,2026-06-20,1,1899,900,0,Delivered,Wallet,CUS-1184,Social commerce
+ORD-10907,Daily skincare kit,Beauty,2026-06-21,3,1299,500,390,Delivered,Cash on delivery,CUS-1245,Social commerce
+ORD-10954,Ceramic mug set,Home & Living,2026-06-21,1,799,340,0,Delivered,Debit card,CUS-1396,Marketplace
+ORD-10992,Ceramic mug set,Home & Living,2026-06-21,2,799,340,160,Delivered,Cash on delivery,CUS-1424,Online store
+ORD-11002,Canvas tote,Accessories,2026-06-21,2,599,200,0,Delivered,Wallet,CUS-1060,Social commerce
+ORD-11023,Travel grooming kit,Beauty,2026-06-21,3,1499,650,0,Delivered,UPI,CUS-1253,Social commerce
+ORD-11026,Everyday backpack,Fashion,2026-06-21,3,1999,880,0,Delivered,UPI,CUS-1032,Online store
+ORD-11085,Everyday backpack,Fashion,2026-06-21,3,1999,880,600,Delivered,Wallet,CUS-1016,Online store
+ORD-11134,Daily skincare kit,Beauty,2026-06-21,2,1299,500,0,Delivered,Debit card,CUS-1213,Marketplace
+ORD-11136,USB-C power bank,Electronics,2026-06-21,2,1499,720,0,Delivered,Wallet,CUS-1220,Social commerce
+ORD-10875,Cotton essentials tee,Fashion,2026-06-22,1,899,340,90,Delivered,Cash on delivery,CUS-1115,Marketplace
+ORD-10904,Wireless earbuds,Electronics,2026-06-22,2,2499,1290,0,Returned,Credit card,CUS-1409,Social commerce
+ORD-10915,Wireless earbuds,Electronics,2026-06-22,2,2499,1290,500,Delivered,Cash on delivery,CUS-1324,Marketplace
+ORD-10917,Glass water bottle,Home & Living,2026-06-22,3,699,240,0,Delivered,Debit card,CUS-1369,Online store
+ORD-10971,Polarized sunglasses,Accessories,2026-06-22,3,1599,670,0,Delivered,Credit card,CUS-1453,Social commerce
+ORD-10989,Ceramic mug set,Home & Living,2026-06-22,2,799,340,0,Delivered,Credit card,CUS-1195,Marketplace
+ORD-11058,Leather card holder,Accessories,2026-06-22,3,849,280,0,Delivered,Cash on delivery,CUS-1436,Online store
+ORD-11063,Leather card holder,Accessories,2026-06-22,1,849,280,0,Delivered,Wallet,CUS-1398,Marketplace
+ORD-11078,Cotton essentials tee,Fashion,2026-06-22,1,899,340,90,Pending,Cash on delivery,CUS-1370,Marketplace
+ORD-11088,Cotton essentials tee,Fashion,2026-06-22,3,899,340,270,Returned,Wallet,CUS-1479,Marketplace
+ORD-11118,Leather card holder,Accessories,2026-06-22,2,849,280,0,Returned,Debit card,CUS-1070,Marketplace
+ORD-11127,Wireless earbuds,Electronics,2026-06-22,2,2499,1290,0,Delivered,Cash on delivery,CUS-1467,Marketplace
+ORD-10905,Glass water bottle,Home & Living,2026-06-23,2,699,240,0,Returned,Debit card,CUS-1008,Marketplace
+ORD-10942,Bluetooth speaker,Electronics,2026-06-23,2,1899,900,0,Delivered,UPI,CUS-1013,Online store
+ORD-11000,Desk lamp,Home & Living,2026-06-23,2,1699,750,340,Delivered,Credit card,CUS-1381,Social commerce
+ORD-11027,Desk lamp,Home & Living,2026-06-23,1,1699,750,170,Pending,Wallet,CUS-1313,Marketplace
+ORD-11046,Travel grooming kit,Beauty,2026-06-23,3,1499,650,450,Pending,UPI,CUS-1226,Social commerce
+ORD-11047,Wireless earbuds,Electronics,2026-06-23,1,2499,1290,0,Delivered,UPI,CUS-1309,Online store
+ORD-11065,Classic sneakers,Fashion,2026-06-23,3,2999,1550,0,Delivered,Credit card,CUS-1247,Online store
+ORD-11084,Ceramic mug set,Home & Living,2026-06-23,1,799,340,0,Delivered,Cash on delivery,CUS-1185,Marketplace
+ORD-10883,Canvas tote,Accessories,2026-06-24,2,599,200,0,Delivered,Cash on delivery,CUS-1017,Marketplace
+ORD-10903,Polarized sunglasses,Accessories,2026-06-24,1,1599,670,160,Delivered,Wallet,CUS-1468,Social commerce
+ORD-10914,Daily skincare kit,Beauty,2026-06-24,2,1299,500,0,Delivered,Credit card,CUS-1196,Online store
+ORD-10918,Classic sneakers,Fashion,2026-06-24,2,2999,1550,0,Delivered,Credit card,CUS-1140,Social commerce
+ORD-10930,Canvas tote,Accessories,2026-06-24,1,599,200,0,Delivered,Debit card,CUS-1325,Marketplace
+ORD-10935,USB-C power bank,Electronics,2026-06-24,2,1499,720,0,Delivered,Wallet,CUS-1221,Marketplace
+ORD-10966,Polarized sunglasses,Accessories,2026-06-24,3,1599,670,0,Returned,Wallet,CUS-1331,Social commerce
+ORD-10980,Canvas tote,Accessories,2026-06-24,3,599,200,0,Delivered,Credit card,CUS-1248,Online store
+ORD-10981,Leather card holder,Accessories,2026-06-24,2,849,280,0,Cancelled,Wallet,CUS-1470,Online store
+ORD-11043,Leather card holder,Accessories,2026-06-24,3,849,280,0,Delivered,Wallet,CUS-1017,Social commerce
+ORD-11069,Polarized sunglasses,Accessories,2026-06-24,3,1599,670,0,Delivered,UPI,CUS-1169,Online store
+ORD-11116,Leather card holder,Accessories,2026-06-24,3,849,280,0,Delivered,Wallet,CUS-1302,Social commerce
+ORD-10911,Classic sneakers,Fashion,2026-06-25,3,2999,1550,0,Delivered,Debit card,CUS-1302,Online store
+ORD-10928,Leather card holder,Accessories,2026-06-25,1,849,280,0,Delivered,Debit card,CUS-1292,Marketplace
+ORD-11006,Cotton essentials tee,Fashion,2026-06-25,3,899,340,0,Delivered,Credit card,CUS-1183,Social commerce
+ORD-11098,Smartwatch,Electronics,2026-06-25,3,3999,2200,0,Delivered,Wallet,CUS-1081,Social commerce
+ORD-11115,Wireless earbuds,Electronics,2026-06-25,2,2499,1290,0,Delivered,Wallet,CUS-1044,Online store
+ORD-10872,USB-C power bank,Electronics,2026-06-26,3,1499,720,0,Delivered,Wallet,CUS-1194,Online store
+ORD-11011,Wireless earbuds,Electronics,2026-06-26,2,2499,1290,0,Delivered,UPI,CUS-1461,Social commerce
+ORD-11028,Cotton essentials tee,Fashion,2026-06-26,2,899,340,0,Delivered,Cash on delivery,CUS-1311,Social commerce
+ORD-11035,Bluetooth speaker,Electronics,2026-06-26,1,1899,900,0,Delivered,UPI,CUS-1178,Online store
+ORD-11051,Hydrating serum,Beauty,2026-06-26,3,1099,420,0,Delivered,Cash on delivery,CUS-1099,Marketplace
+ORD-11056,Hydrating serum,Beauty,2026-06-26,2,1099,420,0,Delivered,Credit card,CUS-1316,Social commerce
+ORD-11066,Polarized sunglasses,Accessories,2026-06-26,2,1599,670,0,Delivered,Wallet,CUS-1091,Online store
+ORD-11093,Wireless earbuds,Electronics,2026-06-26,1,2499,1290,0,Delivered,Cash on delivery,CUS-1040,Online store
+ORD-11095,Hydrating serum,Beauty,2026-06-26,3,1099,420,0,Delivered,Debit card,CUS-1324,Social commerce
+ORD-11102,Desk lamp,Home & Living,2026-06-26,3,1699,750,510,Delivered,UPI,CUS-1138,Marketplace
+ORD-11103,Hydrating serum,Beauty,2026-06-26,2,1099,420,220,Delivered,Credit card,CUS-1368,Social commerce
+ORD-11119,Hydrating serum,Beauty,2026-06-26,1,1099,420,0,Delivered,Cash on delivery,CUS-1444,Social commerce
+ORD-10879,Polarized sunglasses,Accessories,2026-06-27,2,1599,670,0,Delivered,Credit card,CUS-1237,Social commerce
+ORD-10894,Everyday backpack,Fashion,2026-06-27,3,1999,880,0,Delivered,Credit card,CUS-1168,Online store
+ORD-10902,Canvas tote,Accessories,2026-06-27,1,599,200,0,Delivered,Cash on delivery,CUS-1365,Social commerce
+ORD-10913,Daily skincare kit,Beauty,2026-06-27,3,1299,500,0,Delivered,Cash on delivery,CUS-1163,Online store
+ORD-10949,Everyday backpack,Fashion,2026-06-27,2,1999,880,0,Delivered,UPI,CUS-1145,Online store
+ORD-10962,USB-C power bank,Electronics,2026-06-27,1,1499,720,0,Delivered,Cash on delivery,CUS-1340,Marketplace
+ORD-11054,Bluetooth speaker,Electronics,2026-06-27,1,1899,900,0,Delivered,Cash on delivery,CUS-1238,Online store
+ORD-10880,Hydrating serum,Beauty,2026-06-28,2,1099,420,0,Pending,Credit card,CUS-1199,Online store
+ORD-10887,Leather card holder,Accessories,2026-06-28,1,849,280,85,Delivered,Cash on delivery,CUS-1390,Social commerce
+ORD-10895,Desk lamp,Home & Living,2026-06-28,1,1699,750,0,Delivered,Cash on delivery,CUS-1194,Social commerce
+ORD-10908,Daily skincare kit,Beauty,2026-06-28,2,1299,500,260,Delivered,UPI,CUS-1391,Online store
+ORD-10925,Desk lamp,Home & Living,2026-06-28,3,1699,750,510,Delivered,UPI,CUS-1089,Marketplace
+ORD-10941,Desk lamp,Home & Living,2026-06-28,3,1699,750,0,Pending,Debit card,CUS-1186,Social commerce
+ORD-10995,Smartwatch,Electronics,2026-06-28,2,3999,2200,800,Delivered,UPI,CUS-1152,Social commerce
+ORD-11009,Travel grooming kit,Beauty,2026-06-28,1,1499,650,150,Delivered,Wallet,CUS-1415,Marketplace
+ORD-11055,Hydrating serum,Beauty,2026-06-28,1,1099,420,0,Cancelled,Credit card,CUS-1042,Online store
+ORD-11083,Polarized sunglasses,Accessories,2026-06-28,3,1599,670,0,Delivered,Wallet,CUS-1051,Social commerce
+ORD-11141,Ceramic mug set,Home & Living,2026-06-28,3,799,340,240,Delivered,Cash on delivery,CUS-1446,Social commerce
+ORD-10892,Classic sneakers,Fashion,2026-06-29,3,2999,1550,900,Delivered,Cash on delivery,CUS-1202,Marketplace
+ORD-10967,Ceramic mug set,Home & Living,2026-06-29,1,799,340,0,Delivered,UPI,CUS-1165,Marketplace
+ORD-10997,USB-C power bank,Electronics,2026-06-29,1,1499,720,0,Delivered,Credit card,CUS-1149,Marketplace
+ORD-11033,Polarized sunglasses,Accessories,2026-06-29,3,1599,670,0,Delivered,Credit card,CUS-1435,Online store
+ORD-11080,Hydrating serum,Beauty,2026-06-29,3,1099,420,0,Delivered,Wallet,CUS-1440,Social commerce
+ORD-11137,Travel grooming kit,Beauty,2026-06-29,2,1499,650,0,Delivered,Wallet,CUS-1032,Online store
+ORD-10890,Canvas tote,Accessories,2026-06-30,2,599,200,0,Delivered,Cash on delivery,CUS-1113,Social commerce
+ORD-10976,Polarized sunglasses,Accessories,2026-06-30,2,1599,670,0,Delivered,UPI,CUS-1460,Online store
+ORD-10998,Wireless earbuds,Electronics,2026-06-30,1,2499,1290,0,Delivered,Credit card,CUS-1023,Social commerce
